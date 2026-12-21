@@ -231,11 +231,24 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 .walk:disabled{opacity:.3;cursor:default}
 .hall *,.guide *,.foyer *{translate:none}
 @media (max-width:640px){.hall,.guide{margin-left:calc(50% - 50vw)}}
-@media (max-width:700px){.foyer{margin-top:0}.rm{height:auto;aspect-ratio:3/4}.bw{padding:6% 4% 8%}.works{flex-direction:column;gap:12px}.piece{height:46%}.walltext{max-width:88%;text-align:center;align-items:center;padding:8px 12px}.wt-t{font-size:15px}.wt-m{font-size:10px}.wt-d{font-size:11px}.bench{width:52%}.lamp{display:none}.ticket{transform:none}.guide{padding:18px 24px 28px}.note{top:24%}}
+@media (max-width:700px){.rm.is3d .walltext{text-align:center;align-items:center}.foyer{margin-top:0}.rm{height:auto;aspect-ratio:3/4}.bw{padding:6% 4% 8%}.works{flex-direction:column;gap:12px}.piece{height:46%}.walltext{max-width:88%;text-align:center;align-items:center;padding:8px 12px}.wt-t{font-size:15px}.wt-m{font-size:10px}.wt-d{font-size:11px}.bench{width:52%}.lamp{display:none}.ticket{transform:none}.guide{padding:18px 24px 28px}.note{top:24%}}
 @media (prefers-reduced-motion:reduce){.bw .frame,.ticket{transition:none}.rooms{scroll-behavior:auto}}
 .items *{translate:none!important}
 
 @media (prefers-reduced-motion:reduce){.frame,.pimg img{transition:none}}
+
+/* real 3D room when the browser can draw it */
+.gl{position:absolute;inset:0;z-index:0}
+.gl canvas{display:block;width:100%!important;height:100%!important}
+.rm:not(.is3d) .gl{display:none}
+.rm.is3d > .ceil,.rm.is3d > .lw,.rm.is3d > .rw,.rm.is3d > .flr,.rm.is3d > .bench,.rm.is3d .glow{display:none}
+.rm.is3d .bw{background:none;box-shadow:none;inset:0;padding:0;pointer-events:none}
+.rm.is3d .piece{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);opacity:0}
+.rm.is3d .piece .frame{pointer-events:auto}
+.rm.is3d .walltext{position:absolute;margin:0;width:var(--lw,200px);max-width:none;font-size:calc(var(--lw,200px) * .072);padding:.9em 1em;gap:.35em;transform:translate(0,0);pointer-events:auto}
+.rm.is3d .wt-t{font-size:1.25em}.rm.is3d .wt-m{font-size:.62em}.rm.is3d .wt-d{font-size:.78em}
+.rm.is3d .works{position:static}
+@media (max-width:700px){.rm.is3d .walltext{font-size:13px;padding:10px 12px}}
 </style>
 </head>
 <body>
@@ -276,6 +289,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 {% set room = 0 %}
 {% for rmd in galleryRooms %}{% set room = room + 1 %}
 <article class="rm" data-no="{{ "0" if room < 10 }}{{ room }}" data-name="{{ rmd.name }}" data-about="{{ rmd.about }}" aria-label="Room {{ room }}: {{ rmd.name }}">
+<div class="gl" aria-hidden="true"></div>
 <div class="ceil" aria-hidden="true"><span class="rail"></span><span class="lamp" style="--x:30%"></span><span class="lamp" style="--x:50%"></span><span class="lamp" style="--x:70%"></span></div>
 <div class="lw" aria-hidden="true"><div class="note"><svg class="nclip" viewBox="0 0 26 70" fill="none" stroke="#BB0303" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 24V52a4.5 4.5 0 0 1-9 0V11a7 7 0 0 1 14 0V56a9 9 0 0 1-18 0V18"/></svg><span class="n-a">Room {{ "0" if room < 10 }}{{ room }}</span><span class="n-b">{{ rmd.name }}</span></div></div>
 <div class="rw" aria-hidden="true"></div>
@@ -378,5 +392,6 @@ rs.addEventListener('scroll',function(){var k=Math.round(rs.scrollLeft/rs.client
 rs.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();nx.click()}if(e.key==='ArrowLeft'){e.preventDefault();pv.click()}});
 if(rooms.length)show(0);})();
 </script>
+<script type="module" src="/media/js/gallery3d.js"></script>
 </body>
 </html>
