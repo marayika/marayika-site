@@ -174,7 +174,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 .pimg{display:block;width:100%;background:#FFFFFF;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 22px rgba(0,0,0,.07);overflow:hidden}
 .pimg img{display:block;width:100%;height:auto;transition:transform .5s ease}
 .items a:hover .pimg img{transform:scale(1.02)}
-.items .it-t{margin-top:6px}
+.items .it-t{margin-top:6px;font-size:18px!important;line-height:1.35}
 .items .it-s{font-style:italic;color:#141414!important;font-size:18px!important;font-size-adjust:none!important}
 /* gallery: works hung on the wall, caption strip as wide as the work */
 .wall{display:flex;flex-direction:column;gap:104px}
@@ -238,7 +238,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 {% else %}
 <ul class="items">
 {% for post in collections.diary | reverse %}{% if post.data.category == cat.match %}{% set found = 1 %}
-<li><a href="{{ post.data.link }}" target="_blank" rel="noopener">{% if post.data.cover %}<span class="pimg"><img src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}" loading="lazy"></span>{% endif %}<span class="it-t">{{ post.data.title }}&nbsp;<span aria-hidden="true" style="color: #BB0303"><svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></span></span>{% if post.data.subtitle %}<span class="it-s">{{ post.data.subtitle }}</span>{% endif %}</a></li>
+<li><a href="{{ post.data.link }}" target="_blank" rel="noopener">{% if post.data.cover %}<span class="pimg"><img src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}" loading="lazy"></span>{% endif %}<span class="it-t">{{ post.data.title }}&nbsp;<span aria-hidden="true" style="color: #BB0303"><svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></span></span></a></li>
 {% endif %}{% endfor %}
 </ul>
 {% endif %}
