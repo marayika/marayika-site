@@ -69,9 +69,19 @@ summary::-webkit-details-marker{display:none}
 <style id="fell">
 /* IM Fell English everywhere except the handwritten notes */
 body{font-family:'IM Fell English',Georgia,serif}
-:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.53}
+:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.5}
 :is(h1,h2,h3,.t,.pub-t,.es-t,.al-n,.tg-t,.xo h3,.pc h3){letter-spacing:0 !important}
 input,button,select,textarea{font-family:'IM Fell English',Georgia,serif}
+</style>
+<style id="calmer">
+/* calmer sizes, closer to Lolwe */
+h1{font-size:clamp(40px,5vw,64px)!important}
+h2:not([style*="font-size: 1"]){font-size:26px!important}
+.sheet .panel .sh h2,.sheet .xp-panel .sh h2,#work .sh h2,#publications .sh h2,.sh h2{font-size:22px!important}
+.t,.pc h3,.xo h3,.es-t{font-size:18px!important}
+[style*="font-family: Caveat"][style*="font-size: 3"],[style*="font-family: Caveat"][style*="font-size: clamp"]{font-size:24px!important}
+.note-red,.sh span,.intro{font-size:22px!important}
+.bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
 </style>
 </head>
 <body>
