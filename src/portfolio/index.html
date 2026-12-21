@@ -13,13 +13,13 @@
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;display=swap">
 <style>
 body{margin:0;background:#FBFAF6}
-a{color:#141414}a:hover{color:#BA2924}
+a{color:#141414}a:hover{color:#BB0303}
 summary::-webkit-details-marker{display:none}
-:focus-visible{outline:2.5px solid #BA2924;outline-offset:3px}
+:focus-visible{outline:2.5px solid #BB0303;outline-offset:3px}
 .lift{transition:transform .25s ease, box-shadow .25s ease}
 .lift:hover{transform:rotate(0deg) translate(-3px,-4px) !important;box-shadow:9px 10px 0 #141414 !important}
 .card{transition:transform .2s ease, box-shadow .2s ease}
-.card:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 #BA2924 !important}
+.card:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 #BB0303 !important}
 @media (prefers-reduced-motion: reduce){.lift,.card{transition:none}}
 @media (max-width: 640px){header,main,footer{padding-left:24px !important;padding-right:24px !important}.margin-line{left:12px !important}}
 </style>
@@ -52,6 +52,8 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 .bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
 </style>
 <style id="tighter">
+.sh span,.bye,.more,.note-red,.intro,.it-d,.empty,.ph,figcaption{font-size-adjust:none!important}
+
 /* smaller italic notes, bolder footer, less dead space */
 [style*="font-style: italic"][style*="font-size: 2"],[style*="font-style: italic"][style*="font-size: 3"],[style*="font-style: italic"][style*="font-size: clamp"]{font-size:18px!important}
 .note-red,.sh span,.intro,.bye,.more{font-size:18px!important}
@@ -61,18 +63,26 @@ footer p:not(.bye){font-weight:700!important;color:#141414!important}
 main{gap:44px!important}
 footer{padding-top:24px!important}
 </style>
+<style id="olive">
+.sheet.red{background:#868229}
+.sheet.red > .blk > .sh h2{color:#FBF8F1!important}
+.sheet.red > .blk > .sh span{color:#F0F5C8!important}
+.sheet.red .pub-t{color:#FBF8F1!important}
+.sheet.red .pub-r,.sheet.red .pub-r *{color:#F0F5C8!important}
+.sheet.red .pub-t a{color:#FBF8F1!important}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
 
-<div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
+<div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BB0303; opacity: 0.55"></div>
 
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
-<a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
+<a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BB0303">.</span></a>
 <details style="position: relative">
 <summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1.5px solid #141414; background: #FFFFFF; box-shadow: 3px 3px 0 #141414"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
 <nav aria-label="Main" style="position: absolute; right: 0; top: calc(100% + 10px); z-index: 20; min-width: 240px; background: #FFFFFF; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #141414; display: flex; flex-direction: column">
-<a href="/portfolio/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
+<a href="/portfolio/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BB0303"></span></a>
 <a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
 <a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
 <a href="/contact/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact</a>
@@ -84,11 +94,11 @@ footer{padding-top:24px!important}
 
 <style>
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
-.note-red{margin:0;font-family:'IM Fell English',Georgia,serif;font-style:italic;font-weight:700;font-size:24px;color:#BA2924}
+.note-red{margin:0;font-family:'IM Fell English',Georgia,serif;font-style:italic;font-weight:700;font-size:24px;color:#BB0303}
 .sh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .sh h2,.h2s{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:32px;letter-spacing:-0.03em}
 .h2s{font-size:24px;letter-spacing:-0.02em}
-.sh span{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:24px;font-weight:700;color:#BA2924}
+.sh span{font-family:'IM Fell English',Georgia,serif;font-style:italic;font-size:24px;font-weight:700;color:#BB0303}
 .blk{display:flex;flex-direction:column;gap:28px}
 /* marquee */
 .orgs{display:flex;flex-direction:column;gap:14px;margin:-28px 0 -28px}
@@ -98,23 +108,23 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .mq-wrap::before{left:-18px;transform:rotate(-6deg)}
 .mq-wrap::after{right:-18px;transform:rotate(5deg)}
 .lg{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:none;border:0;padding:0;cursor:pointer}
-.lg:focus-visible{outline:2.5px solid #BA2924;outline-offset:2px}
-.lg.on img{outline:1.5px solid #BA2924;outline-offset:6px}
+.lg:focus-visible{outline:2.5px solid #BB0303;outline-offset:2px}
+.lg.on img{outline:1.5px solid #BB0303;outline-offset:6px}
 .mq-info{margin:0;padding:4px 0 14px;font-size:16px;color:#333333;border-top:1px dashed #D9D2C3}
 .mq-info b{color:#141414}
 .mq{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);display:flex;touch-action:pan-x pan-y}
 .mq::-webkit-scrollbar{display:none}
 .mq.drag{cursor:grabbing}
-.mq:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
+.mq:focus-visible{outline:2.5px solid #BB0303;outline-offset:4px}
 .mq-track{list-style:none;margin:0;padding:14px 0;display:flex;align-items:center;flex:none}
 .mq-track li{flex:none;display:flex;align-items:center;justify-content:center;width:clamp(104px,10.5vw,132px);height:72px}
 .mq img{display:block;width:auto;mix-blend-mode:multiply;user-select:none}
 .mq-btn{position:absolute;right:0;top:-38px;background:none;border:0;padding:6px 0;font:inherit;font-size:14px;color:#141414;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
-.mq-btn:hover{color:#BA2924}
+.mq-btn:hover{color:#BB0303}
 /* selected work index */
 .idx{list-style:none;margin:0;padding:0;border-top:2px solid #141414}
 .idx li{display:grid;grid-template-columns:6% 34% minmax(0,1fr);column-gap:24px;align-items:start;padding:14px 0 13px;border-bottom:1px solid #141414}
-.idx .n{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:16px;color:#BA2924}
+.idx .n{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:16px;color:#BB0303}
 .idx h3{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:18px;letter-spacing:-0.01em}
 .idx p{margin:0;font-size:16px;color:#333333}
 .idx li.lead{padding:28px 0 27px}
@@ -138,9 +148,9 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .rows li{display:flex;flex-direction:column;padding:14px 0 13px;border-bottom:1px solid #141414}
 .rows b{font-weight:600;font-size:16px}
 .rows span{font-size:16px;color:#333333}
-.rows li.gap{padding:14px 0 13px 20px;border-left:2px solid #BA2924}
+.rows li.gap{padding:14px 0 13px 20px;border-left:2px solid #BB0303}
 .gap p{margin:0}
-.gap-m{font-size:14px;font-weight:600;color:#BA2924}
+.gap-m{font-size:14px;font-weight:600;color:#BB0303}
 .gap-m span{font-weight:400;color:#555555}
 .gap-t{font-weight:600;font-size:16px;color:#141414}
 .gap-d{font-size:16px;color:#333333}
@@ -165,7 +175,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 [data-paper] .surf h3,[data-paper] .surf .kh{line-height:1.25!important}
 .pcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .pc{padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px}
-.pc-l{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#BA2924}
+.pc-l{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#BB0303}
 .pc h3{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:20px;letter-spacing:-0.01em;color:#141414}
 .pc-d{margin:0;font-size:16px;color:#333333}
 .how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 48px;align-items:start;padding:28px 0}
@@ -173,7 +183,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .how-h h2{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:24px;letter-spacing:-0.02em}
 .how-q{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .how-q li{font-family:'IM Fell English', Georgia, serif;font-weight:600;font-size:18px;color:#141414}
-.how-q b{display:block;color:#BA2924;font-size:16px}
+.how-q b{display:block;color:#BB0303;font-size:16px}
 .xp-panel{padding:8px 32px}
 .xo{padding:26px 0;border-bottom:1px dashed #D9D2C3}
 .xo:last-child{border-bottom:0}
@@ -184,7 +194,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .tl{list-style:none;margin:16px 0 0;padding:0 0 0 28px;position:relative;display:flex;flex-direction:column;gap:18px}
 .tl::before{content:"";position:absolute;left:5px;top:10px;bottom:10px;width:2px;background:#141414;opacity:.15}
 .tl li{position:relative}
-.tl li::before{content:"";position:absolute;left:-28px;top:7px;width:12px;height:12px;border-radius:50%;background:#BA2924}
+.tl li::before{content:"";position:absolute;left:-28px;top:7px;width:12px;height:12px;border-radius:50%;background:#BB0303}
 .xr-t{margin:0;font-weight:600;font-size:17px;color:#141414}
 .xr-m{margin:0;font-size:15px;color:#555555}
 .xr-d{margin:4px 0 0;font-size:16px;color:#333333;max-width:72ch}
@@ -193,9 +203,9 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .deg p{margin:0}
 .deg-t{font-weight:600;font-size:17px;color:#141414}
 .deg-s{font-size:16px;color:#333333}
-.tg{margin-top:14px;padding:4px 0 4px 20px;border-left:2px solid #BA2924;display:flex;flex-direction:column;gap:2px}
+.tg{margin-top:14px;padding:4px 0 4px 20px;border-left:2px solid #BB0303;display:flex;flex-direction:column;gap:2px}
 .tg-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:17px;color:#141414}
-.tg-m{font-size:14px;font-weight:600;color:#BA2924}
+.tg-m{font-size:14px;font-weight:600;color:#BB0303}
 .tg-d{font-size:16px;color:#333333;margin-top:6px !important}
 .tg-k{font-size:15px;color:#555555;margin-top:6px !important}
 .tg-k b{color:#141414;font-weight:600}
@@ -216,7 +226,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .al li span{font-size:15px;color:#555555}
 .al p{margin:0}
 .al-n{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:17px;color:#141414}
-.al-r{font-size:15px;color:#BA2924;font-weight:600}
+.al-r{font-size:15px;color:#BB0303;font-weight:600}
 .al-d{font-size:16px;color:#333333}
 @media (max-width:760px){
  .pcs,.how,.how-q,.eh,.g2,.g3,.al{grid-template-columns:minmax(0,1fr)}
@@ -257,18 +267,18 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 /* round 5 */
 .sheet .xr-d{max-width:none}
 .sheet .tl::before{display:none}
-.tl li:not(:last-child)::after{content:"";position:absolute;left:-23px;top:13px;height:calc(100% + 18px);width:2px;background:#BA2924;opacity:.45}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:-23px;top:13px;height:calc(100% + 18px);width:2px;background:#BB0303;opacity:.45}
 .tg summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:2px}
 .tg summary::-webkit-details-marker{display:none}
 .tg-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:16px;color:#141414}
-.tg-m{font-size:14px;font-weight:600;color:#BA2924}
+.tg-m{font-size:14px;font-weight:600;color:#BB0303}
 .tg-m i{font-style:normal;font-weight:500;color:#555555;margin-left:8px;text-decoration:underline;text-underline-offset:3px}
 .tg-m i::after{content:" \2193"}
 .tg[open] .tg-m i{font-size:0;margin:0}
 .tg[open] .tg-m i::after{content:""}
-.tg summary:hover .tg-t,.tg summary:focus-visible .tg-t{color:#BA2924}
-.tg summary:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
-.alh{display:flex;align-items:center;gap:12px;margin:0 0 12px !important;font-size:12px !important;letter-spacing:.14em;color:#BA2924 !important}
+.tg summary:hover .tg-t,.tg summary:focus-visible .tg-t{color:#BB0303}
+.tg summary:focus-visible{outline:2.5px solid #BB0303;outline-offset:4px}
+.alh{display:flex;align-items:center;gap:12px;margin:0 0 12px !important;font-size:12px !important;letter-spacing:.14em;color:#BB0303 !important}
 .alh::after{content:"";flex:1;height:1px;background:#E6E0D2}
 .al ul{gap:12px !important}
 .al li{position:relative;padding-left:0}
@@ -283,10 +293,10 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .pub-c{display:block;margin-bottom:10px;background:#FFFFFF;box-shadow:0 1px 2px rgba(0,0,0,.08),0 8px 20px rgba(0,0,0,.08);transition:transform .2s ease,box-shadow .2s ease}
 .pub-c img{display:block;width:100%;height:auto;aspect-ratio:600/849;object-fit:contain}
 a.pub-c:hover,a.pub-c:focus-visible{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.08),0 14px 28px rgba(0,0,0,.12)}
-a.pub-c:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
+a.pub-c:focus-visible{outline:2.5px solid #BB0303;outline-offset:4px}
 .pub-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:15px;line-height:1.35 !important;color:#141414}
 .pub-r{font-size:14px;color:#555555}
-.pub-l{font-size:14px;font-weight:600;color:#BA2924;text-decoration:underline;text-underline-offset:3px;margin-top:2px}
+.pub-l{font-size:14px;font-weight:600;color:#BB0303;text-decoration:underline;text-underline-offset:3px;margin-top:2px}
 .pub-l:hover{color:#141414}
 [data-paper] .sheet .sh h2{line-height:1.15!important}
 @media (max-width:760px){.pubs{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch;gap:24px 16px}}
@@ -304,8 +314,8 @@ a.pub-c:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
 
 
 <section style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 32px; color: #BA2924">the day job&nbsp;—</p>
-<h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">Evidence,<br>put to use<span style="color: #BA2924">.</span></h1>
+<p style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 32px; color: #BB0303">the day job&nbsp;—</p>
+<h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">Evidence,<br>put to use<span style="color: #BB0303">.</span></h1>
 <p style="margin: 28px 0 0; max-width: 940px; font-size: 19px; color: #141414">I lead research and strategy projects for governments, development partners and the private sector in Rwanda and across Africa. Before that, I worked in fundraising, partnerships and grants management.</p>
 </section>
 
