@@ -89,14 +89,6 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .idx li.lead{padding:28px 0 27px}
 .idx li.lead h3{font-size:24px;letter-spacing:-0.02em}
 .idx li.lead p{font-size:17px}
-/* graduate research */
-.grad{position:relative;max-width:760px;background:#FFFDF7;padding:56px 48px 48px;box-shadow:0 2px 4px rgba(0,0,0,.05),0 14px 30px rgba(0,0,0,.08);display:flex;flex-direction:column;gap:14px}
-.grad .tape{position:absolute;top:-13px;left:50%;width:110px;height:28px;margin-left:-55px;background:rgba(243,236,220,.92);box-shadow:0 1px 2px rgba(0,0,0,.1);transform:rotate(-3deg)}
-.grad h2{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.02em}
-.grad p{margin:0;font-size:16px;line-height:1.6;color:#333333}
-.grad .lede{font-size:20px;line-height:1.5;color:#141414;margin:6px 0}
-.grad .note-red{font-size:26px}
-.grad .kw{font-size:15px;color:#555555;margin-top:6px}
 /* two-column rows: experience, tools */
 .two{list-style:none;margin:0;padding:0;border-top:2px solid #141414}
 .two > li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px;padding:28px 0 27px;border-bottom:1px solid #141414}
@@ -110,11 +102,17 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .two-s p{margin:0;font-size:16px;color:#333333}
 /* education etc */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 56px}
-.cols > div{display:flex;flex-direction:column;gap:14px}
+.cols > div{display:flex;flex-direction:column;gap:22px}
 .rows{list-style:none;margin:0;padding:0;border-top:1px solid #141414}
 .rows li{display:flex;flex-direction:column;padding:14px 0 13px;border-bottom:1px solid #141414}
 .rows b{font-weight:600;font-size:16px}
 .rows span{font-size:16px;color:#333333}
+.rows li.gap{padding:14px 0 13px 20px;border-left:2px solid #BA2924}
+.gap p{margin:0}
+.gap-m{font-size:14px;font-weight:600;color:#BA2924}
+.gap-m span{font-weight:400;color:#555555}
+.gap-t{font-weight:600;font-size:16px;color:#141414}
+.gap-d{font-size:16px;color:#333333}
 .rows2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
 .also{list-style:none;margin:0;padding:0;border-top:1px solid #141414;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
 .also li{padding:14px 0 13px;border-bottom:1px solid #141414}
@@ -124,7 +122,6 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
  .idx li{grid-template-columns:40px minmax(0,1fr);grid-template-areas:"n t" ". d"}
  .idx .n{grid-area:n}.idx h3{grid-area:t}.idx p{grid-area:d}
  .two > li{grid-template-columns:minmax(0,1fr);row-gap:14px}
- .grad{padding:48px 24px 32px}
  .mq-track li{width:28vw}
  .mq-wrap{padding:6px 12px}.mq-wrap::before{left:-8px}.mq-wrap::after{right:-8px}
 }
@@ -149,18 +146,6 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 <ol data-rule class="idx"><li class="lead"><span class="n">01</span><h3>Rwanda Food Innovation Ecosystem Strategy 2026–2035</h3><p>Served as lead author and co-led the development of Rwanda’s Cabinet-approved ten-year strategy to position the country as Africa’s leading proof-of-concept platform for food systems innovation by 2035.</p></li><li><span class="n">02</span><h3>AI Policy, Trust and Safety Research Project</h3><p>Contributed policy and regulatory research to a Google DeepMind project examining trust, safety and responsible AI governance.</p></li><li><span class="n">03</span><h3>Education Landscape and LMS Assessment</h3><p>Served as lead analyst and co-authored a country assessment of education and learning management systems within a four-country study. Developed the Theory of Change narrative for the wider programme covering all ten countries.</p></li><li><span class="n">04</span><h3>National Youth Employment Policy Review</h3><p>Co-led Rwanda’s policy review and coordinated research activities for a multi-country study examining the effectiveness of employment policies and interventions for young women and marginalised youth in Africa.</p></li><li><span class="n">05</span><h3>Regional Non-Tariff Barriers Framework</h3><p>Coordinated research and stakeholder engagement to inform the development of a regional framework for reporting, monitoring and resolving non-tariff barriers in West Africa.</p></li><li><span class="n">06</span><h3>District Development Strategy</h3><p>Led the development of a strategy for a district in Rwanda’s Southern Province, translating national development priorities into a locally grounded plan informed by the district’s economic conditions and development needs.</p></li><li><span class="n">07</span><h3>Rwanda’s Digital Economy</h3><p>Authored a brief on Rwanda’s digital economy and presented the findings at the Mastercard Foundation Partnership Convening as part of the Young Impact Associates programme.</p></li><li><span class="n">08</span><h3>Parliamentarians’ Global Guide to Climate Change 2026–27</h3><p>Contributed research and co-authored insight briefs on carbon innovation for an international publication designed to inform parliamentary action on climate change.</p></li><li><span class="n">09</span><h3>Institutional Fundraising and Grant Portfolio Management</h3><p>Led EarthEnable’s grants management function, overseeing more than 30 active grants across proposal development, donor reporting, compliance and funder relations. Supervised junior grants staff.</p></li><li><span class="n">10</span><h3>Alumni Engagement and Needs Assessment</h3><p>Conducted research for Arizona State University’s Baobab platform to understand African alumni’s needs and transitions. Developed preliminary alumni personas, a needs assessment and a proposed Theory of Change to inform engagement strategies.</p></li></ol>
 </section>
 
-<section class="grad-wrap">
-<article class="grad">
-<div class="tape" aria-hidden="true"></div>
-<p class="note-red">a question I’m sitting with&nbsp;—</p>
-<h2>Touching Grass: The Ethics of GenAI in Knowledge Creation</h2>
-<p class="lede">“Go and be human,” an AI system advised humanity. The room found it profound. I wondered why “go and touch grass” had never received quite the same admiration.</p>
-<p>My graduate research at Arizona State University examines how AI-generated language about human experience comes to be recognised as meaningful or authoritative, and what this reveals about the relationship between language, lived experience and knowledge creation.</p>
-<p>Drawing on critical discourse analysis and poetic inquiry, the project explores what we risk losing when the production of language becomes detached from the people, places and experiences that give it meaning.</p>
-<p class="kw"><em>AI ethics · Knowledge creation · Technology and society</em></p>
-</article>
-</section>
-
 <section id="experience" class="blk">
 <div class="sh"><h2>Experience</h2></div>
 <ul data-rule class="two"><li><h3>Vanguard Economics</h3><div class="roles"><div class="role"><p class="rt">Independent Consultant</p><p class="rd">Regional trade policy research, stakeholder engagement and project coordination.</p></div><div class="role"><p class="rt">Analyst <span class="dur">· 1 yr</span></p><p class="rd">Led and contributed to research and strategy projects for governments, development partners and the private sector across Africa.</p></div><div class="role"><p class="rt">Young Impact Associate <span class="dur">· 11 mos</span></p><p class="rd">Monitoring, evaluation and learning fellowship in partnership with the Mastercard Foundation.</p></div></div></li><li><h3>Arizona State University, EdPlus</h3><div class="roles"><div class="role"><p class="rt">Strategic Management Assistant</p><p class="rd">Alumni research, needs assessment and engagement strategy for the Baobab platform.</p></div></div></li><li><h3>New Carbon Economy Consortium</h3><div class="roles"><div class="role"><p class="rt">Research Fellow, Strategic Projects <span class="dur">· 4 mos</span></p><p class="rd">Climate policy research, knowledge translation and the development of policy briefs.</p></div></div></li><li><h3>Solid’Africa</h3><div class="roles"><div class="role"><p class="rt">Senior Grant Writer <span class="dur">· 4 mos</span></p><p class="rd">Led grant writing and coordinated funding proposals, donor reporting and institutional fundraising materials.</p></div></div></li><li><h3>EarthEnable</h3><div class="roles"><div class="role"><p class="rt">Grant Manager <span class="dur">· 1 yr 4 mos</span></p><p class="rd">Led grant portfolio management, donor relations, compliance and the supervision of junior grants staff.</p></div><div class="role"><p class="rt">Grant Associate <span class="dur">· 1 yr 9 mos</span></p><p class="rd">Managed proposals, donor reporting, grant documentation and compliance.</p></div></div></li><li><h3>British Council</h3><div class="roles"><div class="role"><p class="rt">Rwanda Representative, New Narratives Programme <span class="dur">· 1 yr 1 mo</span></p><p class="rd">One of two participants selected to represent Rwanda in a programme exploring and reimagining narratives between Africa and the UK.</p></div></div></li></ul>
@@ -168,7 +153,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 
 <section class="blk">
 <div class="cols">
-<div><h2 class="h2s">Education</h2><ul data-rule class="rows"><li><b>Graduate Studies in Global Technology and Development</b><span>Arizona State University</span></li><li><b>BA, Communications with Business Concentration</b><span>Southern New Hampshire University</span></li></ul></div>
+<div><h2 class="h2s">Education</h2><ul data-rule class="rows"><li><b>Graduate Studies in Global Technology and Development</b><span>Arizona State University</span></li><li class="gap"><p class="gap-m">Graduate Applied Project · <span>In progress</span></p><p class="gap-t">Touching Grass: The Ethics of GenAI in Knowledge Creation</p><p class="gap-d">Knowledge is not produced independently of the people, places and histories through which it acquires meaning. As GenAI-generated writing increasingly enters academic, publishing and creative work, the concern is that the act of producing text may come to stand in for the more demanding work of thinking, questioning, experiencing and making sense of the world. This inquiry looks at how GenAI-generated language acquires the appearance of knowledge, what is lost when words become detached from the people, and the ethical responsibility of language.</p></li><li><b>BA, Communications with Business Concentration</b><span>Southern New Hampshire University</span></li></ul></div>
 <div><h2 class="h2s">Honours</h2><ul data-rule class="rows"><li><b>Chevening Scholarship Awardee</b><span>UK Foreign, Commonwealth &amp; Development Office</span></li><li><b>Mastercard Foundation Scholar</b><span>Arizona State University</span></li></ul></div>
 </div>
 </section>
