@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://marayika.com/images/og-home.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=Caveat:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;display=swap">
 <style>
 body{margin:0;background:#FBFAF6}
 a{color:#141414}a:hover{color:#BA2924}
@@ -52,7 +52,7 @@ details[open] > nav{animation:menu-in .2s ease-out}
 .toc a:hover svg,.toc a:focus-visible svg{transform:translateX(5px);color:#BA2924}
 .toc a:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
 /* footer */
-.bye{margin:0;font-family:Caveat,cursive;font-weight:700;font-size:24px;color:#BA2924}
+.bye{margin:0;font-family:'IM Fell English',Georgia,serif;font-style:italic;font-weight:700;font-size:24px;color:#BA2924}
 .social{display:flex;flex-wrap:wrap;gap:0 14px;margin:0;padding:0;list-style:none}
 .social a{display:flex;align-items:center;justify-content:center;width:44px;height:44px;margin-left:-9px;color:#141414;transition:color .2s ease,transform .2s ease}
 .social a:hover,.social a:focus-visible{color:#BA2924;transform:translateY(-2px)}
@@ -73,13 +73,13 @@ details[open] > nav{animation:menu-in .2s ease-out}
 [data-paper] h1{line-height:round(0.95em,28px)!important}
 </style>
 <style id="ink">
-/* handwritten notes look like ink from a pen */
-:is([style*="font-family: Caveat"],.note-red,.sh span,.bye,.more,.es-m i,.intro){filter:url(#ink);text-shadow:0 0 .5px rgba(186,41,36,.55),.35px .25px .2px rgba(186,41,36,.28)}
+/* former handwritten notes: IM Fell English italic, as on Lolwe */
+:is([style*="font-style: italic"],.note-red,.sh span,.bye,.more,.es-m i,.intro,.es-ph){font-family:'IM Fell English',Georgia,serif!important;font-style:italic!important;font-weight:400!important}
 </style>
 <style id="fell">
 /* IM Fell English everywhere except the handwritten notes */
 body{font-family:'IM Fell English',Georgia,serif}
-:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.5}
+:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="font-style: italic"]){font-size-adjust:0.5}
 :is(h1,h2,h3,.t,.pub-t,.es-t,.al-n,.tg-t,.xo h3,.pc h3){letter-spacing:0 !important}
 input,button,select,textarea{font-family:'IM Fell English',Georgia,serif}
 </style>
@@ -89,7 +89,7 @@ h1{font-size:clamp(40px,5vw,64px)!important}
 h2:not([style*="font-size: 1"]){font-size:26px!important}
 .sheet .panel .sh h2,.sheet .xp-panel .sh h2,#work .sh h2,#publications .sh h2,.sh h2{font-size:22px!important}
 .t,.pc h3,.xo h3,.es-t{font-size:18px!important}
-[style*="font-family: Caveat"][style*="font-size: 3"],[style*="font-family: Caveat"][style*="font-size: clamp"]{font-size:24px!important}
+[style*="font-style: italic"][style*="font-size: 3"],[style*="font-style: italic"][style*="font-size: clamp"]{font-size:24px!important}
 .note-red,.sh span,.intro{font-size:22px!important}
 .bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
 </style>
@@ -116,7 +116,7 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 
 <section class="hero" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
-<p class="intro" style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 30px; color: #BA2924">hi, I’m Ange, also Marayika</p>
+<p class="intro" style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 30px; color: #BA2924">hi, I’m Ange, also Marayika</p>
 <h1 style="margin: 4px 0 0; max-width: 620px; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">A poet with<br><span style="white-space: nowrap">a day job.</span></h1>
 <p class="hero-p">The day job involves research, public policy, strategy, technology and occasionally convincing people to fund good ideas. The poetry happens whenever it pleases. Both require an unreasonable amount of curiosity about the world and the people who inhabit it.</p>
 </div>
@@ -126,7 +126,7 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 <div aria-hidden="true" style="position: absolute; top: -12px; right: 24px; width: 96px; height: 30px; background: rgba(243, 236, 220, 0.92); box-shadow: 0 1px 2px rgba(0,0,0,0.10); transform: rotate(7deg); z-index: 2"></div>
 <figure style="margin: 0; background: #FFFFFF; padding: 14px 14px 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.06), 0 14px 32px rgba(0,0,0,0.08); transform: rotate(2deg)">
 <img src="/images/ange.jpg" width="900" height="900" fetchpriority="high" decoding="async" alt="Black-and-white portrait of Ange Théonastine Ashimwe in a white blazer, her hair pinned up" style="display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover">
-<figcaption class="cap" style="padding-top: 10px; font-family: Caveat, cursive; font-weight: 500; font-size: 24px; text-align: center">Ange Théonastine Ashimwe · 2026</figcaption>
+<figcaption class="cap" style="padding-top: 10px; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 500; font-size: 24px; text-align: center">Ange Théonastine Ashimwe · 2026</figcaption>
 </figure>
 </div>
 </section>
@@ -134,7 +134,7 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 <section style="display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; align-items: baseline; gap: 14px">
 <h2 style="margin: 0; font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700">Contents</h2>
-<span style="font-family: Caveat, cursive; font-size: 24px; color: #BA2924; font-weight: 700">pick a page ↓</span>
+<span style="font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-size: 24px; color: #BA2924; font-weight: 700">pick a page ↓</span>
 </div>
 <nav data-rule class="toc" aria-label="Contents">
 <a href="/portfolio/"><span class="n">01</span><span class="t">Portfolio</span><span class="d">Research, policy, strategy, partnerships and grants management.</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"></path></svg></a>
@@ -196,6 +196,5 @@ var tm;function later(){clearTimeout(tm);tm=setTimeout(snap,120);}
 snap();if(document.fonts)document.fonts.ready.then(snap);addEventListener('load',snap);addEventListener('resize',later);document.addEventListener('toggle',later,true);
 })();
 </script>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="ink" x="-2%" y="-10%" width="104%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="t"/><feDisplacementMap in="SourceGraphic" in2="t" scale="1.1" xChannelSelector="R" yChannelSelector="G"/></filter></svg>
 </body>
 </html>
