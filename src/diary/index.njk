@@ -150,7 +150,7 @@ header nav[aria-label="Main"]{border:0!important;box-shadow:none!important;backg
 header nav[aria-label="Main"] a{border-bottom:0!important;justify-content:flex-end!important;padding:8px 12px!important}
 header nav[aria-label="Main"] a:hover{color:#BB0303}
 header summary{translate:0 -12px}
-header nav[aria-label="Main"]{min-width:0!important;padding:2px 0!important;top:calc(100% - 8px)!important}
+header nav[aria-label="Main"]{background-image:linear-gradient(#E6E2D8 1px,transparent 1px),linear-gradient(90deg,#E6E2D8 1px,transparent 1px)!important;background-size:28px 28px!important;min-width:0!important;padding:2px 0!important;top:calc(100% - 8px)!important}
 header nav[aria-label="Main"] a{font-size:18px!important;padding:4px 12px!important;white-space:nowrap}
 header nav[aria-label="Main"] a > span[aria-hidden]{display:none!important}
 header nav[aria-label="Main"] a,header nav[aria-label="Main"] a *{transform:none!important;translate:none!important;line-height:1.3!important}
@@ -162,7 +162,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 </style>
 <style id="letters">
 .letters{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;margin-top:88px;padding:64px clamp(20px,4vw,40px) 52px;background-color:#868229;background-image:repeating-linear-gradient(transparent 0 31px,rgba(255,255,255,.13) 31px 32px);box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px rgba(0,0,0,.10);color:#FFFFFF}
-.letters .stamp{position:absolute;top:-30px;left:clamp(20px,4vw,48px);transform:rotate(-6deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.18))}
+.letters .stamp{position:absolute;top:-24px;left:clamp(28px,4vw,48px);transform:rotate(-6deg);overflow:visible;filter:drop-shadow(1px 2px 1.5px rgba(0,0,0,.22))}
 .letters h2{margin:0;font-size:clamp(28px,3.2vw,36px)!important;font-weight:700;line-height:1.1;color:#FFFFFF!important}
 .l-sub{margin:0;font-size:19px;color:#FFFFFF!important;max-width:460px}
 .letters .sub{width:100%;max-width:480px;margin-top:14px}
@@ -207,7 +207,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 </section>
 <section aria-label="Diary sections"><ul class="cats"><li><a href="/diary/poetry/"><span class="cimg"><img src="/media/fall-in-love.jpg" alt="" loading="lazy"></span><span class="ctitle">Poetry</span></a></li><li><a href="/diary/essays/"><span class="cimg"><img src="/media/basket.jpg" alt="" loading="lazy"></span><span class="ctitle">Essays</span></a></li><li><a href="/diary/gallery/"><span class="cimg"><img src="/media/inyambo-1.jpg" alt="" loading="lazy"></span><span class="ctitle">Gallery</span></a></li></ul></section>
 <section class="letters nosnap" aria-labelledby="letters-h">
-<svg class="stamp" aria-hidden="true" viewBox="0 0 104 70" width="104" height="70"><rect x="1" y="1" width="102" height="68" rx="3" fill="#BB0303"/><path d="M3 4 52 40 101 4" fill="none" stroke="#FBF8F1" stroke-width="1.6" stroke-linejoin="round" opacity=".9"/><path d="M3 67 40 32M101 67 64 32" fill="none" stroke="#FBF8F1" stroke-width="1.2" opacity=".45"/><circle cx="52" cy="42" r="12" fill="#8E0202" stroke="#FBF8F1" stroke-width="1"/><text x="52" y="46.5" text-anchor="middle" font-family="IM Fell English, Georgia, serif" font-style="italic" font-size="12" fill="#FBF8F1">m.</text></svg>
+<svg class="stamp" aria-hidden="true" viewBox="0 0 26 70" width="22" height="60" fill="none" stroke="#BB0303" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 24V52a4.5 4.5 0 0 1-9 0V11a7 7 0 0 1 14 0V56a9 9 0 0 1-18 0V18"/></svg>
 <h2 id="letters-h">Letters from the diary</h2>
 <p class="l-sub">When a new page is ready, it comes to you like a letter.</p>
 <form class="sub" action="https://marayika.substack.com/subscribe" method="get" target="_blank">
@@ -259,6 +259,13 @@ res.forEach(function(r){if(Math.abs(r[1])>.3)r[0].style.translate='0 '+r[1].toFi
 var tm;function later(){clearTimeout(tm);tm=setTimeout(snap,120);}
 snap();if(document.fonts)document.fonts.ready.then(snap);addEventListener('load',snap);addEventListener('resize',later);document.addEventListener('toggle',later,true);
 })();
+</script>
+<script>
+/* menu paper: line its grid up with the page grid */
+(function(){var d=document.querySelector('header details'),n=d&&d.querySelector('nav'),pp=document.querySelector('[data-paper]');if(!n||!pp)return;
+function fit(){if(!d.open)return;var pr=pp.getBoundingClientRect(),nr=n.getBoundingClientRect(),W=pp.clientWidth,ox=/590px/.test(pp.getAttribute('style')||'')?Math.max(0,W/2+14-590):0,m=function(v){return ((v%28)+28)%28};
+n.style.setProperty('background-position',m(ox-(nr.left-pr.left))+'px '+m(-(nr.top-pr.top))+'px','important');}
+d.addEventListener('toggle',fit);addEventListener('resize',fit);})();
 </script>
 </body>
 </html>
