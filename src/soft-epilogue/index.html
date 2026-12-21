@@ -129,6 +129,20 @@ main{gap:72px!important}
 .poem{padding-left:24px;border-left:2px solid #BB0303;display:flex;flex-direction:column;gap:0}
 .poem blockquote{margin:0;font-style:italic;font-size:22px;line-height:28px!important;color:#141414;white-space:pre-line}
 .poem .poem-by{margin:0;font-size:14px;letter-spacing:.04em;color:#555555;line-height:28px!important}
+.toc .lib-row{align-items:start;padding:28px 0 36px}
+.lcard{grid-column:3 / span 2;justify-self:start;position:relative;display:flex;flex-direction:column;width:min(100%,420px);box-sizing:border-box;padding:18px 22px 16px;background:#BB0303;color:#FBF8F1;text-decoration:none;transform:rotate(-1.5deg);box-shadow:0 6px 14px rgba(120,0,0,.22);transition:transform .25s ease}
+.lcard:hover{transform:rotate(0deg) scale(1.02)}
+.lcard:focus-visible{outline:2.5px solid #141414;outline-offset:4px}
+.lcard .lc-free{position:absolute;top:14px;right:16px;padding:2px 10px;border:2.5px solid #FBF8F1;color:#FBF8F1;font-weight:700;font-size:16px;letter-spacing:.14em;transform:rotate(-10deg)}
+.lcard .lc-k{color:#FBF8F1;font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.85;padding-right:80px}
+.lcard .lc-t{font-size:20px;font-weight:700;margin:4px 0 12px;font-style:italic}
+.lcard .lc-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:5px 0}
+.lcard .lc-hd{color:#FBF8F1;border-top:2px solid #FBF8F1;border-bottom:1px solid rgba(251,248,241,.7);font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.9}
+.lcard .lc-in{font-style:italic;font-size:19px;border-bottom:1px dashed rgba(251,248,241,.6)}
+.lcard .lc-go,.lcard .lc-go svg{color:#FBF8F1}
+.lcard .lc-go{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:16px}
+.lcard *{translate:none!important}
+@media (max-width:700px){.lcard{grid-column:2 / span 2;transform:none;margin-top:12px}}
 /* hope: tap to read */
 .hope summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font-size:17px;color:#141414}
 .hope summary::-webkit-details-marker{display:none}
@@ -204,7 +218,16 @@ main{gap:72px!important}
 <div class="row"><span class="n">01</span><span class="t">Sell books</span><span class="d">We sell new and second-hand books.</span></div>
 <div class="row"><span class="n">02</span><span class="t">Give books away</span><span class="d">Our profits help us give books away, especially to children. We give directly and through small local initiatives.</span></div>
 <div class="row"><span class="n">03</span><span class="t">Bring readers together</span><span class="d">We curate literary and educational events. People read together, discover new words and worlds, and reimagine the future.</span></div>
-<a class="row lib-row" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener"><span class="n">04</span><span class="t">Read with us</span><span class="d">The free digital library, a shelf you can reach from anywhere.</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"></path></svg></a>
+<div class="row lib-row"><span class="n">04</span><span class="t">Free open-access library</span>
+<a class="lcard nosnap" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener" aria-label="Open the free open-access library">
+<span class="lc-free" aria-hidden="true">FREE</span>
+<span class="lc-k">Soft Epilogue · Library card</span>
+<span class="lc-t">A shelf you can reach from anywhere</span>
+<span class="lc-row lc-hd"><span>Reader</span><span>Taken</span><span>Return</span></span>
+<span class="lc-row lc-in"><span>you</span><span>today</span><span>keep it</span></span>
+<span class="lc-go">Open the library <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></span>
+</a>
+</div>
 </div>
 </section>
 
