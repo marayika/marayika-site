@@ -107,12 +107,31 @@ footer p:not(.bye){font-weight:700!important;color:#141414!important}
 main{gap:44px!important}
 footer{padding-top:24px!important}
 </style>
+<style id="fixedhead">
+/* header stays put at the top while the page scrolls */
+.hbar{position:fixed;top:0;left:0;right:0;z-index:60;background-color:#FBFAF6;background-image:linear-gradient(#E6E2D8 1px,transparent 1px),linear-gradient(90deg,#E6E2D8 1px,transparent 1px);background-size:28px 28px;background-position:max(0px,calc(50% + 14px - 590px)) 0}
+.hspace{height:96px}
+.margin-line{z-index:61}
+html{scroll-padding-top:110px}
+/* plain three-line menu icon, no box */
+header summary{border:0!important;background:transparent!important;box-shadow:none!important;width:48px!important;height:48px!important;margin-right:-12px}
+header summary::-webkit-details-marker{display:none}
+header summary svg{width:26px;height:26px}
+header summary:hover{color:#BB0303}
+header summary:focus-visible{outline:2px solid #BB0303;outline-offset:2px}
+/* simple menu, no box */
+header nav[aria-label="Main"]{border:0!important;box-shadow:none!important;background:#FBFAF6!important;min-width:200px!important;padding:6px 0!important;top:calc(100% + 4px)!important}
+header nav[aria-label="Main"] a{border-bottom:0!important;justify-content:flex-end!important;padding:8px 12px!important}
+header nav[aria-label="Main"] a:hover{color:#BB0303}
+header nav[aria-label="Main"] a,header nav[aria-label="Main"] a *{transform:none!important;translate:none!important;line-height:1.3!important}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
 
 <div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BB0303; opacity: 0.55"></div>
 
+<div class="hbar">
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
 <a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BB0303">.</span></a>
 <details style="position: relative">
@@ -125,6 +144,8 @@ footer{padding-top:24px!important}
 </nav>
 </details>
 </header>
+</div>
+<div class="hspace" aria-hidden="true"></div>
 
 <main style="max-width: 1180px; margin: 0 auto; padding: 56px 40px 0 56px; display: flex; flex-direction: column; gap: 56px">
 
@@ -136,10 +157,10 @@ footer{padding-top:24px!important}
 </div>
 
 <div class="polaroid" style="position: relative; justify-self: center; width: min(100%, 370px); margin-top: 20px">
-<svg class="pclip" style="top: -24px; left: 44px; transform: rotate(-6deg)" aria-hidden="true" viewBox="0 0 26 70" width="22" height="60" fill="none" stroke="#868229" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 24V52a4.5 4.5 0 0 1-9 0V11a7 7 0 0 1 14 0V56a9 9 0 0 1-18 0V18"/></svg>
-<figure style="margin: 0; background: #FFFFFF; padding: 14px 14px 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.06), 0 14px 32px rgba(0,0,0,0.08); transform: rotate(2deg)">
+<svg class="pclip" style="top: -24px; left: 44px; transform: rotate(-6deg)" aria-hidden="true" viewBox="0 0 26 70" width="22" height="60" fill="none" stroke="#BB0303" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 24V52a4.5 4.5 0 0 1-9 0V11a7 7 0 0 1 14 0V56a9 9 0 0 1-18 0V18"/></svg>
+<figure style="margin: 0; background: #868229; padding: 14px 14px 18px; box-shadow: 0 2px 4px rgba(0,0,0,0.06), 0 14px 32px rgba(0,0,0,0.08); transform: rotate(2deg)">
 <img src="/images/ange.jpg" width="900" height="900" fetchpriority="high" decoding="async" alt="Black-and-white portrait of Ange Théonastine Ashimwe in a white blazer, her hair pinned up" style="display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover">
-<figcaption class="cap" style="padding-top: 10px; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 500; font-size: 24px; text-align: center">Ange Théonastine Ashimwe · 2026</figcaption>
+<figcaption class="cap" style="color: #FFFFFF; padding-top: 10px; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 500; font-size: 24px; text-align: center">Ange Théonastine Ashimwe · 2026</figcaption>
 </figure>
 </div>
 </section>
