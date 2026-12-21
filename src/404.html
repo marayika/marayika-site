@@ -62,11 +62,9 @@ main{gap:44px!important}
 footer{padding-top:24px!important}
 </style>
 <style id="fixedhead">
-/* header stays put at the top while the page scrolls */
-.hbar{position:fixed;top:0;left:0;right:0;z-index:60;background-color:#FBFAF6;background-image:linear-gradient(#E6E2D8 1px,transparent 1px),linear-gradient(90deg,#E6E2D8 1px,transparent 1px);background-size:28px 28px;background-position:max(0px,calc(50% + 14px - 590px)) 0}
-.hspace{height:96px}
-.margin-line{z-index:61}
-html{scroll-padding-top:110px}
+/* header scrolls with the page */
+.hbar{position:relative;z-index:60}
+.hspace{display:none}
 /* plain three-line menu icon, no box */
 header summary{border:0!important;background:transparent!important;box-shadow:none!important;width:48px!important;height:48px!important;margin-right:-12px}
 header summary::-webkit-details-marker{display:none}
