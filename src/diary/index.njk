@@ -28,7 +28,7 @@ summary::-webkit-details-marker{display:none}
 </style>
 <style>
 /* compact essays */
-.essay{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;align-items:center;padding:24px 0;border-bottom:1px dashed #9A958C;text-decoration:none;color:#141414}
+.essay{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;align-items:center;padding:28px 0;border-bottom:1px dashed #DDD5C6;text-decoration:none;color:#141414}
 .es-c{display:block;background:#FFFFFF;padding:6px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 6px 16px rgba(0,0,0,.08);transition:transform .2s ease}
 .es-c img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
 .es-ph{display:flex;align-items:flex-end;aspect-ratio:16/10;background:#F4CFC9;padding:10px;font-family:Caveat,cursive;font-weight:700;font-size:20px;line-height:1.05}
@@ -41,7 +41,7 @@ summary::-webkit-details-marker{display:none}
 .es-s{font-size:16px;line-height:1.5;color:#333333;max-width:640px}
 .essay:hover .es-t{color:#BA2924}.essay:hover .es-c{transform:translateY(-2px)}
 .essay:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
-@media (max-width:640px){.essay{grid-template-columns:110px minmax(0,1fr);gap:14px;padding:18px 0}.es-t{font-size:17px}.es-s{font-size:15px}}
+@media (max-width:640px){.essay{grid-template-columns:128px minmax(0,1fr);gap:16px;padding:22px 0}.es-t{font-size:17px}.es-s{font-size:15px}}
 /* subscribe form */
 .sub{display:flex;flex-direction:column;gap:8px}
 .sub label{font-weight:600;font-size:15px}
@@ -51,6 +51,16 @@ summary::-webkit-details-marker{display:none}
 .sub button:hover{background:#BA2924;border-color:#BA2924}
 .sub p{margin:0;font-size:14px;color:#555555}
 @media (prefers-reduced-motion:reduce){.es-c{transition:none}}
+</style>
+<style>
+.more{margin:0;text-align:center;font-family:Caveat,cursive;font-weight:700;font-size:28px;color:#BA2924}
+.zoom{display:block;cursor:zoom-in}
+.zoom:focus-visible{outline:2.5px solid #BA2924;outline-offset:2px}
+.lb{border:0;padding:0;background:transparent;max-width:min(92vw,1000px);max-height:92vh}
+.lb::backdrop{background:rgba(20,20,20,.82)}
+.lb{overflow:visible}
+.lb img{display:block;box-sizing:border-box;max-width:min(92vw,1000px);max-height:84vh;width:auto;height:auto;margin:0 auto;background:#FFFFFF;padding:8px}
+.lb button{display:block;margin:10px auto 0;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;padding:8px 18px;border:0;background:#FBFAF6;color:#141414;cursor:pointer}
 </style>
 </head>
 <body>
@@ -74,7 +84,7 @@ summary::-webkit-details-marker{display:none}
 <main style="max-width: 1180px; margin: 0 auto; padding: 56px 40px 56px 56px; display: flex; flex-direction: column; gap: 72px">
 
 <section style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 34px; color: #BA2924">a few pages from my diary&nbsp;—</p>
+<p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 34px; color: #BA2924">the other pages&nbsp;—</p>
 <h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">diary<span style="color: #BA2924">.</span></h1>
 <p style="margin: 8px 0 0; max-width: 560px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 26px; line-height: 1.28; letter-spacing: -0.01em">Poetry, essays, <span style="white-space: nowrap">images and memory.</span></p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px"><button type="button" class="chip" data-filter="all" aria-pressed="true" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #141414; color: #FBFAF6">All</button><button type="button" class="chip" data-filter="Poetry" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Poetry</button><button type="button" class="chip" data-filter="Essay" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Essays</button><button type="button" class="chip" data-filter="Gallery" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Gallery</button></div>
@@ -82,20 +92,20 @@ summary::-webkit-details-marker{display:none}
 
 <section aria-label="Featured pieces" style="display: flex; flex-direction: column; border-top: 2px solid #141414">
 {% for post in collections.diary | reverse %}
-{% if post.data.images and post.data.images.length %}<div data-category="{{ post.data.category }}" class="entry" style="display: flex; flex-direction: {{ 'row' if loop.index is odd else 'row-reverse' }}; flex-wrap: wrap; align-items: center; gap: 28px 56px; padding: 48px 0; border-bottom: 1px dashed #9A958C; color: #141414">
+{% if post.data.images and post.data.images.length %}<div data-category="{{ post.data.category }}" class="entry" style="display: flex; flex-direction: {{ 'row' if loop.index is odd else 'row-reverse' }}; flex-wrap: wrap; align-items: center; gap: 28px 56px; padding: 40px 0; border-bottom: 1px dashed #DDD5C6; color: #141414">
 <figure class="lift" style="margin: 0; flex: 1 1 340px; max-width: 540px; min-width: 0; position: relative; background: #FFFFFF; padding: 12px 12px 14px; border: 1px solid #E6E0D2; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07); transform: rotate({{ '-1.2' if loop.index is odd else '1.4' }}deg)">
 <div aria-hidden="true" style="position: absolute; top: -13px; left: 50%; margin-left: -48px; width: 96px; height: 26px; background: rgba(226, 214, 186, 0.85); transform: rotate(-3deg)"></div>
-<div style="display: grid; grid-template-columns: repeat({{ post.data.images | length if post.data.images | length < 3 else 3 }}, minmax(0, 1fr)); gap: 8px">{% for im in post.data.images %}<img src="{{ im }}" alt="{{ post.data.cover_alt }}" style="display: block; width: 100%; height: auto">{% endfor %}</div>
+<div style="display: grid; grid-template-columns: repeat({{ post.data.images | length if post.data.images | length < 3 else 3 }}, minmax(0, 1fr)); gap: 8px">{% for im in post.data.images %}<a href="{{ im }}" class="zoom" aria-label="View artwork {{ loop.index }} of {{ post.data.images | length }} at full size"><img src="{{ im }}" alt="{{ post.data.cover_alt }}" style="display: block; width: 100%; height: auto"></a>{% endfor %}</div>
 <figcaption style="padding-top: 10px; font-family: Caveat, cursive; font-weight: 500; font-size: 22px; text-align: center">{{ post.data.note }}</figcaption>
 </figure>
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 18px; color: #BA2924">{{ '0' if loop.index < 10 }}{{ loop.index }}</span><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #555555">{{ post.data.category }}</span></p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #555555">{{ post.data.category }}</span></p>
 <h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em">{{ post.data.title }}</h2>
 {% if post.data.subtitle %}<p style="margin: 0; max-width: 520px; font-family: Inter, system-ui, sans-serif; font-size: 19px; line-height: 1.45; color: #333333">{{ post.data.subtitle }}</p>{% endif %}
 </div>
 </div>{% else %}<a href="{{ post.data.link }}" target="_blank" rel="noopener" data-category="{{ post.data.category }}" class="entry essay">
 <span class="es-c">{% if post.data.cover %}<img loading="lazy" decoding="async" src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}">{% else %}<span class="es-ph">{{ post.data.title }}</span>{% endif %}</span>
-<span class="es-b"><span class="es-m"><b>{{ '0' if loop.index < 10 }}{{ loop.index }}</b><i>{{ post.date | dayMonthYear }}</i><span>{{ post.data.category }}</span></span>
+<span class="es-b"><span class="es-m"><i>{{ post.date | dayMonthYear }}</i><span>{{ post.data.category }}</span></span>
 <span class="es-t">{{ post.data.title }}<span aria-hidden="true">&nbsp;↗</span></span>
 {% if post.data.subtitle %}<span class="es-s">{{ post.data.subtitle }}</span>{% endif %}</span>
 </a>{% endif %}
@@ -120,6 +130,7 @@ summary::-webkit-details-marker{display:none}
 </form>
 </div>
 </section>
+<p class="more">more pages to come.</p>
 </main>
 
 <footer style="max-width: 1180px; margin: 0 auto; padding: 0 40px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #555555">
@@ -148,5 +159,12 @@ var n=0;document.querySelectorAll('.entry').forEach(function(e){var on=(f==='all
 });});
 </script>
 <script>var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();</script>
+<dialog class="lb" aria-label="Artwork at full size"><img alt=""><button type="button">Close</button></dialog>
+<script>
+(function(){var d=document.querySelector('.lb');if(!d||!d.showModal)return;var im=d.querySelector('img');
+document.querySelectorAll('.zoom').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var i=a.querySelector('img');im.src=a.href;im.alt=i.alt;d.showModal();});});
+d.querySelector('button').addEventListener('click',function(){d.close();});
+d.addEventListener('click',function(e){if(e.target===d)d.close();});})();
+</script>
 </body>
 </html>
