@@ -1,6 +1,7 @@
 ---
 permalink: /diary/
 ---
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -98,6 +99,40 @@ footer p:not(.bye){font-weight:700!important;color:#141414!important}
 main{gap:44px!important}
 footer{padding-top:24px!important}
 </style>
+<style id="diary2">
+/* diary: image-led editorial layout */
+.d-hero{display:flex;flex-direction:column;gap:10px}
+.d-hero h1{margin:0;font-weight:700;font-size:clamp(40px,5vw,64px);line-height:.95}
+.d-hero p{margin:0;font-size:19px}
+.cats{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.cats a{display:flex;flex-direction:column;align-items:center;gap:14px;text-decoration:none;color:#141414}
+.cimg{display:block;width:100%;aspect-ratio:16/10;overflow:hidden;background:#F1ECE0;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 22px rgba(0,0,0,.07)}
+.cimg img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.cimg .ph{display:flex;align-items:center;justify-content:center;width:100%;height:100%;font-style:italic;color:#555555;font-size:18px}
+.ctitle{font-size:24px;font-weight:700;text-align:center}
+.cats a:hover .cimg img{transform:scale(1.03)}
+.cats a:hover .ctitle{color:#BA2924}
+.cats a:focus-visible{outline:2.5px solid #BA2924;outline-offset:6px}
+.back{font-size:16px;color:#141414;text-decoration:none}
+.back:hover{color:#BA2924}
+.items{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px}
+.items a{display:flex;flex-direction:column;align-items:center;gap:10px;text-decoration:none;color:#141414;text-align:center}
+.it-t{font-size:22px;font-weight:700;line-height:1.25}
+.it-d{font-style:italic;color:#BA2924;font-size:17px}
+.it-s{font-size:16px;color:#333333;max-width:520px}
+.items a:hover .it-t{color:#BA2924}
+.items a:hover .cimg img{transform:scale(1.03)}
+.series{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.seq{display:grid;gap:12px;width:100%}
+.seq button{padding:0;border:0;background:#FFFFFF;cursor:zoom-in;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 22px rgba(0,0,0,.07)}
+.seq img{display:block;width:100%;height:auto}
+.seq button:focus-visible{outline:2.5px solid #BA2924;outline-offset:3px}
+.empty{margin:0;text-align:center;font-style:italic;color:#555555;font-size:18px}
+.lb .nav{display:flex;justify-content:center;gap:8px}
+.lb .nav button{margin:10px 0 0}
+@media (max-width:700px){.cats,.items{grid-template-columns:minmax(0,1fr);gap:36px}.ctitle{font-size:22px}.seq{grid-template-columns:minmax(0,1fr)!important}}
+@media (prefers-reduced-motion:reduce){.cimg img{transition:none}}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
@@ -117,38 +152,12 @@ footer{padding-top:24px!important}
 </details>
 </header>
 
-<main style="max-width: 1180px; margin: 0 auto; padding: 56px 40px 56px 56px; display: flex; flex-direction: column; gap: 72px">
-
-<section style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 34px; color: #BA2924">the other pages&nbsp;—</p>
-<h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">diary<span style="color: #BA2924">.</span></h1>
-<p style="margin: 8px 0 0; max-width: 560px; font-family: 'IM Fell English', Georgia, serif; font-size: 26px; line-height: 1.28; letter-spacing: -0.01em">Poetry, essays, <span style="white-space: nowrap">images and memory.</span></p>
-<div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px"><button type="button" class="chip" data-filter="all" aria-pressed="true" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #141414; color: #FBFAF6">All</button><button type="button" class="chip" data-filter="Poetry" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Poetry</button><button type="button" class="chip" data-filter="Essay" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Essays</button><button type="button" class="chip" data-filter="Gallery" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Gallery</button></div>
+<main style="max-width: 1180px; margin: 0 auto; padding: 56px 40px 56px 56px; display: flex; flex-direction: column; gap: 56px">
+<section class="d-hero">
+<h1>diary<span style="color: #BA2924">.</span></h1>
+<p>Poetry, essays, images and memory.</p>
 </section>
-
-<section aria-label="Featured pieces" style="display: flex; flex-direction: column; border-top: 2px solid #141414">
-{% for post in collections.diary | reverse %}
-{% if post.data.images and post.data.images.length %}<div data-category="{{ post.data.category }}" class="entry" style="display: flex; flex-direction: {{ 'row' if loop.index is odd else 'row-reverse' }}; flex-wrap: wrap; align-items: center; gap: 28px 56px; padding: 40px 0; border-bottom: 1px dashed #DDD5C6; color: #141414">
-<figure class="lift" style="margin: 0; flex: 1 1 340px; max-width: 540px; min-width: 0; position: relative; background: #FFFFFF; padding: 12px 12px 14px; border: 1px solid #E6E0D2; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07); transform: rotate({{ '-1.2' if loop.index is odd else '1.4' }}deg)">
-<div aria-hidden="true" style="position: absolute; top: -13px; left: 50%; margin-left: -48px; width: 96px; height: 26px; background: rgba(226, 214, 186, 0.85); transform: rotate(-3deg)"></div>
-<div style="display: grid; grid-template-columns: repeat({{ post.data.images | length if post.data.images | length < 3 else 3 }}, minmax(0, 1fr)); gap: 8px">{% for im in post.data.images %}<a href="{{ im }}" class="zoom" aria-label="View artwork {{ loop.index }} of {{ post.data.images | length }} at full size"><img src="{{ im }}" alt="{{ post.data.cover_alt }}" style="display: block; width: 100%; height: auto"></a>{% endfor %}</div>
-<figcaption style="padding-top: 10px; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 500; font-size: 22px; text-align: center">{{ post.data.note }}</figcaption>
-</figure>
-<div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
-<p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #555555">{{ post.data.category }}</span></p>
-<h2 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em">{{ post.data.title }}</h2>
-{% if post.data.subtitle %}<p style="margin: 0; max-width: 520px; font-family: 'IM Fell English', Georgia, serif; font-size: 19px; line-height: 1.45; color: #333333">{{ post.data.subtitle }}</p>{% endif %}
-</div>
-</div>{% else %}<a href="{{ post.data.link }}" target="_blank" rel="noopener" data-category="{{ post.data.category }}" class="entry essay">
-<span class="es-c">{% if post.data.cover %}<img loading="lazy" decoding="async" src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}">{% else %}<span class="es-ph">{{ post.data.title }}</span>{% endif %}</span>
-<span class="es-b"><span class="es-m"><i>{{ post.date | dayMonthYear }}</i><span>{{ post.data.category }}</span></span>
-<span class="es-t">{{ post.data.title }}<span aria-hidden="true">&nbsp;↗</span></span>
-{% if post.data.subtitle %}<span class="es-s">{{ post.data.subtitle }}</span>{% endif %}</span>
-</a>{% endif %}
-{% endfor %}
-</section>
-<p data-empty-note hidden style="margin: -40px 0 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 30px; color: #555555">nothing on this shelf yet — soon.</p>
-
+<section aria-label="Diary sections"><ul class="cats"><li><a href="/diary/poetry/"><span class="cimg"><img src="/media/fall-in-love.jpg" alt="" loading="lazy"></span><span class="ctitle">Poetry</span></a></li><li><a href="/diary/essays/"><span class="cimg"><img src="/media/basket.jpg" alt="" loading="lazy"></span><span class="ctitle">Essays</span></a></li><li><a href="/diary/gallery/"><span class="cimg"><img src="/media/inyambo-1.jpg" alt="" loading="lazy"></span><span class="ctitle">Gallery</span></a></li><li><a href="/diary/memory/"><span class="cimg"><span class="ph">photographs coming</span></span><span class="ctitle">Memory</span></a></li></ul></section>
 <section class="nosnap" aria-label="Get new pages by email" style="position: relative; margin-top: 24px; background-color: #FFFFFF; background-image: repeating-linear-gradient(transparent 0 31px, #EDE6D8 31px 32px); border: 1px solid #E6E0D2; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07); padding: 84px clamp(20px, 4vw, 40px) 32px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px 56px">
 <div aria-hidden="true" style="position: absolute; top: -22px; left: clamp(20px, 4vw, 48px); width: 78px; height: 94px; background: #FBFAF6; border: 2px dashed #BA2924; outline: 6px solid #FBFAF6; transform: rotate(-4deg); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px">
 <img loading="lazy" decoding="async" src="/images/diary-logo.jpg" alt="" style="display: block; width: 62px; height: 62px; object-fit: cover">
@@ -186,13 +195,6 @@ footer{padding-top:24px!important}
   var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }); }, {rootMargin: '0px 0px -8% 0px'});
   document.querySelectorAll('main > section').forEach(function(s, i){ if (i === 0) s.classList.add('in'); else io.observe(s); });
 })();
-</script>
-<script>
-document.querySelectorAll('.chip').forEach(function(c){c.addEventListener('click',function(){
-var f=c.getAttribute('data-filter');
-document.querySelectorAll('.chip').forEach(function(o){var on=o===c;o.setAttribute('aria-pressed',on);o.style.background=on?'#141414':'#FFFFFF';o.style.color=on?'#FBFAF6':'#141414';});
-var n=0;document.querySelectorAll('.entry').forEach(function(e){var on=(f==='all'||e.getAttribute('data-category')===f);e.style.display=on?'':'none';if(on)n++;});var note=document.querySelector('[data-empty-note]');if(note)note.hidden=n>0;
-});});
 </script>
 <script>var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();</script>
 <dialog class="lb" aria-label="Artwork at full size"><img alt=""><button type="button">Close</button></dialog>
