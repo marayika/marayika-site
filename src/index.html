@@ -69,7 +69,7 @@ details[open] > nav{animation:menu-in .2s ease-out}
 </style>
 <style id="notebook">
 /* Notebook: every line of writing rests on a grid line (28px). */
-[data-paper] :is(p,li,h2,h3,figcaption,summary,span,a,div):not(h1 *){line-height:round(up,1.15em,28px)!important}
+[data-paper] :is(p,li,h2,h3,figcaption,summary,span,a,div):not(h1 *):not(.nosnap,.nosnap *){line-height:round(up,1.15em,28px)!important}
 [data-paper] h1{line-height:round(0.95em,28px)!important}
 </style>
 <style id="ink">
@@ -92,6 +92,16 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 [style*="font-style: italic"][style*="font-size: 3"],[style*="font-style: italic"][style*="font-size: clamp"]{font-size:24px!important}
 .note-red,.sh span,.intro{font-size:22px!important}
 .bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
+</style>
+<style id="tighter">
+/* smaller italic notes, bolder footer, less dead space */
+[style*="font-style: italic"][style*="font-size: 2"],[style*="font-style: italic"][style*="font-size: 3"],[style*="font-style: italic"][style*="font-size: clamp"]{font-size:18px!important}
+.note-red,.sh span,.intro,.bye,.more{font-size:18px!important}
+.es-m i{font-size:15px!important}
+figcaption[style*="font-style: italic"]{font-size:17px!important}
+footer p:not(.bye){font-weight:700!important;color:#141414!important}
+main{gap:44px!important}
+footer{padding-top:24px!important}
 </style>
 </head>
 <body>

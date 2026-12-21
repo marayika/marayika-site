@@ -51,6 +51,16 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 .note-red,.sh span,.intro{font-size:22px!important}
 .bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
 </style>
+<style id="tighter">
+/* smaller italic notes, bolder footer, less dead space */
+[style*="font-style: italic"][style*="font-size: 2"],[style*="font-style: italic"][style*="font-size: 3"],[style*="font-style: italic"][style*="font-size: clamp"]{font-size:18px!important}
+.note-red,.sh span,.intro,.bye,.more{font-size:18px!important}
+.es-m i{font-size:15px!important}
+figcaption[style*="font-style: italic"]{font-size:17px!important}
+footer p:not(.bye){font-weight:700!important;color:#141414!important}
+main{gap:44px!important}
+footer{padding-top:24px!important}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
