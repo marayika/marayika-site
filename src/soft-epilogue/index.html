@@ -87,12 +87,34 @@ header nav[aria-label="Main"] a,header nav[aria-label="Main"] a *{transform:none
 footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 </style>
 <style id="se-simple">
+main{gap:72px!important}
+/* section headings: one pattern for every section */
+.se-sec{display:flex;flex-direction:column;gap:20px}
+.se-head{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px;padding-top:14px;border-top:1.5px solid #141414}
+.se-head h2{margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em}
+.se-note{font-style:italic;color:#BB0303;font-size:18px}
+/* what we do: rows like the home contents */
+.se-list{list-style:none;margin:0;padding:0}
+.se-list li{display:grid;grid-template-columns:56px minmax(0,240px) minmax(0,1fr);gap:8px 24px;align-items:baseline;padding:14px 0;border-bottom:1px solid #D9D2C3}
+.se-list .n{color:#BB0303;font-size:15px}
+.se-list .t{font-size:20px;font-weight:700}
+.se-list .d{font-size:17px;color:#333333}
+/* free library */
+.lib{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:28px 64px;align-items:start}
+.lib-l{display:flex;flex-direction:column;align-items:flex-start;gap:16px}
+.lib-l p{margin:0;font-size:19px;color:#333333}
+.lib-btn{display:inline-flex;align-items:center;gap:10px;background:#141414;color:#FBFAF6;text-decoration:none;padding:12px 24px;border-radius:999px;font-size:17px}
+.lib-btn:hover{background:#868229}
+.lib-card{position:relative;display:flex;flex-direction:column;background:#FBF8F1;border:1px solid #E6E0D2;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 20px rgba(0,0,0,.07);padding:20px 22px 16px;text-decoration:none;color:#141414;transform:rotate(1.5deg)}
+.lc-free{position:absolute;top:14px;right:16px;padding:3px 10px;border:2.5px solid #BB0303;color:#BB0303;font-weight:700;font-size:18px;letter-spacing:.12em;transform:rotate(-10deg);opacity:.85}
+.lc-k{padding-right:84px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:#555555}
+.lc-t{font-size:22px;font-weight:600;margin:4px 0 12px}
+.lc-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:6px 0}
+.lc-hd{border-top:2px solid #141414;border-bottom:1px solid #141414;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#555555}
+.lc-in{font-style:italic;font-size:20px;border-bottom:1px solid #D9CDBC}
 /* hope: tap to read */
-.hope summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:10px}
+.hope summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font-size:17px;color:#141414}
 .hope summary::-webkit-details-marker{display:none}
-.h-note{font-style:italic;color:#BB0303;font-size:18px}
-.h-title{font-size:32px;font-weight:700;line-height:1.1;letter-spacing:-0.03em;color:#141414}
-.h-open{display:inline-flex;align-items:center;gap:10px;font-size:17px;color:#141414;margin-top:4px}
 .h-plus{position:relative;width:26px;height:26px;border-radius:50%;background:#868229;flex:none}
 .h-plus::before,.h-plus::after{content:"";position:absolute;left:50%;top:50%;width:12px;height:1.8px;background:#FFFFFF;transform:translate(-50%,-50%);transition:transform .25s ease}
 .h-plus::after{transform:translate(-50%,-50%) rotate(90deg)}
@@ -101,9 +123,9 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 .hope[open] .h-lbl::after{content:"close the story"}
 .hope summary:hover .h-lbl{color:#868229}
 .hope summary:focus-visible{outline:2px solid #BB0303;outline-offset:6px}
-.h-body{display:flex;flex-direction:column;gap:14px;padding-top:22px}
+.h-body{padding-top:20px;max-width:860px}
 .hope[open] .h-body{animation:hope-in .35s ease-out}
-@keyframes hope-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes hope-in{from{opacity:0}to{opacity:1}}
 /* come in and shop: olive paper, like the diary letters */
 .shop{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;margin-top:24px;padding:64px clamp(20px,4vw,40px) 52px;background-color:#868229;background-image:repeating-linear-gradient(transparent 0 31px,rgba(255,255,255,.13) 31px 32px);box-shadow:0 1px 2px rgba(0,0,0,.08),0 10px 24px rgba(0,0,0,.10);color:#FFFFFF}
 .sclip{position:absolute;top:-24px;left:clamp(28px,4vw,48px);transform:rotate(-6deg);overflow:visible;filter:drop-shadow(1px 2px 1.5px rgba(0,0,0,.22))}
@@ -113,7 +135,8 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 .s-btns a{display:inline-flex;align-items:center;padding:12px 22px;border:1.5px solid #FFFFFF;color:#FFFFFF;text-decoration:none;font-size:17px}
 .s-btns a.s-main{background:#FFFFFF;color:#5C5A1C}
 .s-btns a:hover{background:#F0F5C8;border-color:#F0F5C8;color:#5C5A1C}
-.shop *,.why *{translate:none!important}
+.shop *{translate:none!important}
+@media (max-width:700px){.se-list li{grid-template-columns:40px minmax(0,1fr)}.se-list .d{grid-column:2}.lib{grid-template-columns:minmax(0,1fr)}.lib-card{transform:none}}
 @media (prefers-reduced-motion:reduce){.hope[open] .h-body{animation:none}.h-plus::after{transition:none}}
 </style>
 </head>
@@ -144,7 +167,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 <div style="display: flex; flex-direction: column; gap: 18px; min-width: 0">
 <p style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 34px; color: #BB0303">my bookshop&nbsp;—</p>
 <h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">soft<br>epilogue<span style="color: #BB0303">.</span></h1>
-<p style="margin: 8px 0 0; max-width: 500px; font-family: 'IM Fell English', Georgia, serif; font-size: 19px; line-height: 1.4; color: #333333">Reading is both a pleasure and a way to learn, and access to books is <span style="white-space: nowrap">a human right.</span></p>
+<p style="margin: 8px 0 0; max-width: 560px; font-family: 'IM Fell English', Georgia, serif; font-size: 19px; line-height: 1.4; color: #333333">Reading is both a pleasure and a way to learn, and access to books is <span style="white-space: nowrap">a human right.</span></p>
 </div>
 
 <div aria-hidden="true" style="display: flex; align-items: flex-end; justify-content: center; gap: 6px; height: 340px; border-bottom: 3px solid #141414; padding: 0 12px">
@@ -158,52 +181,36 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 
 
 
-<section class="nosnap" style="display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap">
-<h2 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em">What we do</h2>
-<span style="font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-size: 24px; color: #BB0303">three things, done with care</span>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px">
-<article style="background: #FFFFFF; border: 1px solid #E6E0D2; padding: 30px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07)">
-<span style="font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 34px; color: #BB0303; line-height: 1">1.</span>
-<h3 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15">Sell books</h3>
-<p style="margin: 0; color: #333333">We sell new and second-hand books.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #E6E0D2; padding: 30px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07)">
-<span style="font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 34px; color: #BB0303; line-height: 1">2.</span>
-<h3 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15">Give books away</h3>
-<p style="margin: 0; color: #333333">Our profits help us give books away, especially to children. We give directly and through small local initiatives.</p>
-</article>
-<article style="background: #FFFFFF; border: 1px solid #E6E0D2; padding: 30px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07)">
-<span style="font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 34px; color: #BB0303; line-height: 1">3.</span>
-<h3 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 26px; line-height: 1.15">Bring readers together</h3>
-<p style="margin: 0; color: #333333">We curate literary and educational events. People read together, discover new words and worlds, and reimagine the future.</p>
-</article>
-</div>
+<section class="se-sec">
+<div class="se-head"><h2>What we do</h2><span class="se-note">three things, done with care</span></div>
+<ol class="se-list">
+<li><span class="n">01</span><span class="t">Sell books</span><span class="d">We sell new and second-hand books.</span></li>
+<li><span class="n">02</span><span class="t">Give books away</span><span class="d">Our profits help us give books away, especially to children. We give directly and through small local initiatives.</span></li>
+<li><span class="n">03</span><span class="t">Bring readers together</span><span class="d">We curate literary and educational events. People read together, discover new words and worlds, and reimagine the future.</span></li>
+</ol>
 </section>
 
-<section class="nosnap" aria-label="Free library" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 40px 64px; align-items: center">
-<div style="display: flex; flex-direction: column; gap: 14px; min-width: 0">
-<p style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 30px; color: #BB0303">read with us&nbsp;—</p>
-<h2 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 32px; line-height: 1.1; letter-spacing: -0.03em">The free library<span style="color: #BB0303">.</span></h2>
-<p style="margin: 0; max-width: 460px; color: #333333">A shelf you can reach from anywhere.</p>
-<a href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; margin-top: 6px; background: #141414; color: #FBFAF6; text-decoration: none; padding: 16px 28px; border-radius: 999px; font-weight: 500">Open the library<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 18c3.8-4 7.6-8 11.6-11.8M9 6.4c2.9-.2 5.8-.3 8.6-.2.2 2.8.2 5.6 0 8.4"></path></svg></a></div>
-<a href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" aria-label="Open the free library" style="position: relative; justify-self: center; width: min(100%, 420px); background: #FBF8F1; border: 1px solid #E6E0D2; box-shadow: 0 1px 2px rgba(0,0,0,0.06), 0 8px 20px rgba(0,0,0,0.07); padding: 22px 24px 18px; text-decoration: none; color: #141414; transform: rotate(1.5deg); box-sizing: border-box">
-<div aria-hidden="true" style="position: absolute; top: 16px; right: 18px; padding: 4px 12px; border: 2.5px solid #BB0303; color: #BB0303; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 20px; letter-spacing: 0.12em; transform: rotate(-10deg); opacity: 0.85">FREE</div>
-<p style="margin: 0; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: #555555">Soft Epilogue · Library card</p>
-<p style="margin: 6px 0 14px; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 24px">Borrowed by</p>
-<div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-top: 2px solid #141414; border-bottom: 1px solid #141414; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #555555; padding: 6px 0"><span>Reader</span><span>Taken</span><span>Return</span></div>
-<div style="display: grid; grid-template-columns: 1.4fr 1fr 1fr; border-bottom: 1px solid #D9CDBC; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-size: 22px; line-height: 1.2; padding: 8px 0"><span>you</span><span>today</span><span>keep it</span></div>
+<section class="se-sec">
+<div class="se-head"><h2>The free library</h2><span class="se-note">read with us</span></div>
+<div class="lib">
+<div class="lib-l">
+<p>A shelf you can reach from anywhere.</p>
+<a class="lib-btn" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener">Open the library <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></a>
+</div>
+<a class="lib-card nosnap" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener" aria-label="Open the free library">
+<span class="lc-free" aria-hidden="true">FREE</span>
+<span class="lc-k">Soft Epilogue · Library card</span>
+<span class="lc-t">Borrowed by</span>
+<span class="lc-row lc-hd"><span>Reader</span><span>Taken</span><span>Return</span></span>
+<span class="lc-row lc-in"><span>you</span><span>today</span><span>keep it</span></span>
 </a>
+</div>
 </section>
 
-<section class="why" style="max-width: 720px">
+<section class="se-sec why">
+<div class="se-head"><h2>Hope is our inheritance<span style="color: #BB0303">.</span></h2><span class="se-note">why the name</span></div>
 <details class="hope">
-<summary aria-label="Hope is our inheritance: why the name. Read the story">
-<span class="h-note">why the name&nbsp;—</span>
-<span class="h-title">Hope is our inheritance<span style="color: #BB0303">.</span></span>
-<span class="h-open"><span class="h-plus" aria-hidden="true"></span><span class="h-lbl"></span></span>
-</summary>
+<summary><span class="h-plus" aria-hidden="true"></span><span class="h-lbl"></span></summary>
 <div class="h-body">
 <div style="display: flex; flex-direction: column; gap: 14px; color: #333333; font-size: 18px; line-height: 1.65">
 <p style="margin: 0">The name comes from a poem by nikka ursula. It found me when I kept asking myself what I could possibly have done to deserve the pain I was in.</p>
@@ -215,7 +222,7 @@ We are good people and we have suffered enough."</blockquote>
 <p style="margin: 0">The poem was kind and sad, a soft reminder that what I was feeling was deeply human and universal. It also reminded me that we cannot measure how good or bad we are with how lucky or unlucky we are.&nbsp;There’s so much we can do but sometimes, life just happens. I think knowing the difference helps us give ourselves a little grace, and extend that same grace to others.</p>
 <p style="margin: 0">Books carried me through those days and allowed me imagine all the beautiful epilogues I could have, and that’s how I have stayed alive to tell this story.</p>
 </div>
-<p style="margin: 4px 0 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 30px; line-height: 1.15; color: #141414; font-style: normal">Soft Epilogue exists to pass that hope on.</p>
+<p style="margin: 28px 0 0; font-family: 'IM Fell English', Georgia, serif; font-style: italic; font-weight: 700; font-size: 24px; line-height: 1.2; color: #141414; font-style: normal">Soft Epilogue exists to pass that hope on.</p>
 </div>
 </details>
 </section>
@@ -275,5 +282,6 @@ function fit(){if(!d.open)return;var pr=pp.getBoundingClientRect(),nr=n.getBound
 n.style.setProperty('background-position',m(ox-(nr.left-pr.left))+'px '+m(-(nr.top-pr.top))+'px','important');}
 d.addEventListener('toggle',fit);addEventListener('resize',fit);})();
 </script>
+<script>(function(){var d=document.querySelector(".hope");if(d)d.addEventListener("toggle",function(){dispatchEvent(new Event("resize"))});})();</script>
 </body>
 </html>

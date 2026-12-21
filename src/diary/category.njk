@@ -177,7 +177,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 .items .it-t{margin-top:6px;font-size:18px!important;line-height:1.35}
 .items .it-s{font-style:italic;color:#141414!important;font-size:18px!important;font-size-adjust:none!important}
 /* gallery house: rooms you walk through */
-.foyer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:-20px}
+.foyer{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 40px;margin-top:-40px}
 .g-intro{margin:0;font-size:19px;color:#333333;max-width:520px}
 .ticket{position:relative;display:grid;grid-template-columns:auto auto;gap:2px 18px;align-items:center;padding:12px 22px 12px 18px;background:#BB0303;color:#FBF8F1;text-decoration:none;transform:rotate(-2deg);box-shadow:0 6px 14px rgba(120,0,0,.22);-webkit-mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;mask:radial-gradient(circle 9px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 9px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;transition:transform .25s ease}
 .ticket:hover{transform:rotate(0deg) scale(1.03)}
@@ -219,7 +219,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 .wt-t{font-size:clamp(14px,1.45vw,21px);font-weight:700;line-height:1.2}
 .wt-m{font-size:clamp(9px,.78vw,12px);letter-spacing:.04em;color:#5A4D40}
 .wt-d{font-size:clamp(10px,.92vw,14px);color:#3A3027;margin-top:4px!important}
-.bench{position:absolute;left:50%;bottom:3%;width:min(32%,400px);height:auto;transform:translateX(-50%);pointer-events:none;z-index:2}
+.bench{position:absolute;left:36%;bottom:5%;width:min(26%,330px);height:auto;transform:translateX(-50%) rotate(-1.5deg);pointer-events:none;z-index:2}
 .guide{position:relative;z-index:2;box-sizing:border-box;width:100vw;margin-left:calc(50% - 50vw - 8px);background:#141414;color:#FFFFFF;padding:20px max(24px,calc(50vw - 590px + 56px)) 28px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 40px;align-items:center}
 .guide p{margin:0;line-height:1.35;color:#FFFFFF}
 .gd-l{display:flex;flex-direction:column;gap:2px}
@@ -392,6 +392,5 @@ rs.addEventListener('scroll',function(){var k=Math.round(rs.scrollLeft/rs.client
 rs.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();nx.click()}if(e.key==='ArrowLeft'){e.preventDefault();pv.click()}});
 if(rooms.length)show(0);})();
 </script>
-<script type="module" src="/media/js/gallery3d.js"></script>
 </body>
 </html>
