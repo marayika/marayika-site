@@ -168,6 +168,32 @@ header nav[aria-label="Main"] a,header nav[aria-label="Main"] a *{transform:none
 .arw{display:inline-block;width:.9em;height:.9em;vertical-align:-0.1em;flex:none}
 footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 </style>
+<style id="shelves">
+/* entries: whole image, title, black italic line */
+.items{align-items:start}
+.pimg{display:block;width:100%;background:#FFFFFF;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 22px rgba(0,0,0,.07);overflow:hidden}
+.pimg img{display:block;width:100%;height:auto;transition:transform .5s ease}
+.items a:hover .pimg img{transform:scale(1.02)}
+.items .it-t{margin-top:6px}
+.items .it-s{font-style:italic;color:#141414!important;font-size:18px!important;font-size-adjust:none!important}
+/* gallery: works hung on the wall, each with a museum label */
+.wall{display:flex;flex-direction:column;gap:96px}
+.work{display:flex;flex-direction:column;align-items:center;gap:36px}
+.hang{display:grid;grid-template-columns:repeat(min(var(--n),3),minmax(0,1fr));gap:clamp(16px,3vw,40px);width:100%;max-width:980px;align-items:start}
+.frame{padding:clamp(10px,1.6vw,18px);border:0;background:#FFFFFF;cursor:zoom-in;outline:1px solid #2A2A2A;outline-offset:-1px;box-shadow:0 2px 3px rgba(0,0,0,.10),0 18px 34px rgba(0,0,0,.14);transition:transform .25s ease,box-shadow .25s ease}
+.frame img{display:block;width:100%;height:auto}
+.frame:hover{transform:translateY(-4px);box-shadow:0 4px 6px rgba(0,0,0,.10),0 26px 44px rgba(0,0,0,.16)}
+.frame:focus-visible{outline:2.5px solid #BB0303;outline-offset:4px}
+.label{width:100%;max-width:420px;background:#FFFFFF;border-left:3px solid #868229;padding:16px 20px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 6px 14px rgba(0,0,0,.06);text-align:left;display:flex;flex-direction:column;gap:4px}
+.label p{margin:0}
+.lb-t{font-size:20px;font-weight:700;line-height:1.25}
+.lb-n{font-style:italic;color:#BB0303;font-size:17px!important}
+.lb-s{font-size:16px;color:#333333;line-height:1.5;margin-top:4px!important}
+.lb-m{font-size:13px;color:#555555;letter-spacing:.02em;margin-top:8px!important}
+.wall *,.items *{translate:none!important}
+@media (max-width:700px){.hang{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:6px 2px 26px;max-width:none;-webkit-overflow-scrolling:touch}.hang .frame{flex:0 0 78%;scroll-snap-align:center}.wall{gap:56px}.work{gap:20px}}
+@media (prefers-reduced-motion:reduce){.frame,.pimg img{transition:none}}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
@@ -198,18 +224,23 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 <section>
 {% set found = 0 %}
 {% if cat.slug == 'gallery' %}
+<div class="wall">
 {% for post in collections.diary | reverse %}{% if post.data.category == cat.match %}{% set found = 1 %}
-<div class="series">
-<div class="seq" style="grid-template-columns: repeat({{ post.data.images | length if post.data.images | length < 3 else 3 }}, minmax(0, 1fr))">{% for im in post.data.images %}<button type="button" class="zoomb" data-src="{{ im }}" data-set="{{ loop.index0 }}" aria-label="View {{ post.data.title }}, image {{ loop.index }} of {{ post.data.images | length }}, at full size"><img src="{{ im }}" alt="{{ post.data.cover_alt }}" loading="lazy"></button>{% endfor %}</div>
-<span class="it-t">{{ post.data.title }}</span>
-{% if post.data.note %}<span class="it-d">{{ post.data.note }}</span>{% endif %}
-{% if post.data.subtitle %}<span class="it-s">{{ post.data.subtitle }}</span>{% endif %}
+<article class="work">
+<div class="hang" style="--n: {{ post.data.images | length }}">{% for im in post.data.images %}<button type="button" class="zoomb frame" data-src="{{ im }}" aria-label="View {{ post.data.title }}, frame {{ loop.index }} of {{ post.data.images | length }}, at full size"><img src="{{ im }}" alt="{{ post.data.cover_alt }}" loading="lazy"></button>{% endfor %}</div>
+<div class="label">
+<p class="lb-t">{{ post.data.title }}</p>
+{% if post.data.note %}<p class="lb-n">{{ post.data.note }}</p>{% endif %}
+{% if post.data.subtitle %}<p class="lb-s">{{ post.data.subtitle }}</p>{% endif %}
+<p class="lb-m">Digital illustration · {{ post.data.images | length }} frame{% if post.data.images | length != 1 %}s{% endif %} · Ange Théonastine Ashimwe</p>
 </div>
+</article>
 {% endif %}{% endfor %}
+</div>
 {% else %}
 <ul class="items">
 {% for post in collections.diary | reverse %}{% if post.data.category == cat.match %}{% set found = 1 %}
-<li><a href="{{ post.data.link }}" target="_blank" rel="noopener"><span class="cimg">{% if post.data.cover %}<img src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}" loading="lazy">{% endif %}</span><span class="it-t">{{ post.data.title }}&nbsp;<span aria-hidden="true" style="color: #BB0303"><svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></span></span><span class="it-d">{{ post.date | dayMonthYear }}</span>{% if post.data.subtitle %}<span class="it-s">{{ post.data.subtitle }}</span>{% endif %}</a></li>
+<li><a href="{{ post.data.link }}" target="_blank" rel="noopener">{% if post.data.cover %}<span class="pimg"><img src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}" loading="lazy"></span>{% endif %}<span class="it-t">{{ post.data.title }}&nbsp;<span aria-hidden="true" style="color: #BB0303"><svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></span></span>{% if post.data.subtitle %}<span class="it-s">{{ post.data.subtitle }}</span>{% endif %}</a></li>
 {% endif %}{% endfor %}
 </ul>
 {% endif %}
