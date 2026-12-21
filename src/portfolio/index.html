@@ -70,6 +70,12 @@ footer{padding-top:24px!important}
 .sheet.red .pub-t,.sheet.red .pub-t a{color:#FBF8F1!important}
 .sheet.red .pub-p,.sheet.red .pub-r,.sheet.red .pub-r *{color:#F0F5C8!important}
 </style>
+<style id="pin">
+/* olive push pin in place of the tape */
+section.orgs .mq-wrap::before,section.orgs .mq-wrap::after{width:auto;height:auto;background:none;box-shadow:none;transform:none;left:auto;right:auto}
+section.orgs .mq-wrap::before{content:"";top:-9px;left:16px;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 32%,#C9C46A 0 18%,#868229 46%,#55521A 100%);box-shadow:0 2px 3px rgba(0,0,0,.28),2px 5px 7px rgba(0,0,0,.14);z-index:3}
+section.orgs .mq-wrap::after{content:"";top:6px;left:28px;right:auto;width:3px;height:9px;border-radius:2px;background:rgba(0,0,0,.18);transform:rotate(-28deg);z-index:2}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
