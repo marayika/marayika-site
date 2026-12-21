@@ -21,19 +21,20 @@ summary::-webkit-details-marker{display:none}
 .card{transition:transform .2s ease, box-shadow .2s ease}
 .card:hover{transform:translate(-3px,-3px);box-shadow:5px 5px 0 #BA2924 !important}
 @media (prefers-reduced-motion: reduce){.lift,.card{transition:none}}
-@media (max-width: 640px){header,main,footer{padding-left:44px !important;padding-right:20px !important}}
+@media (max-width: 640px){header,main,footer{padding-left:24px !important;padding-right:24px !important}.margin-line{left:12px !important}}
 </style>
 <style id="notebook">
 /* Notebook: every line of writing rests on a grid line (28px). */
 [data-paper] :is(p,li,h2,h3,figcaption,summary,span,a,div):not(h1 *){line-height:round(up,1.15em,28px)!important}
 [data-paper] h1{line-height:round(0.95em,28px)!important}
+[data-paper] .grad *{line-height:1.55!important}[data-paper] .grad h2{line-height:1.2!important}[data-paper] .grad .note-red{line-height:1.2!important}
 [data-paper] .card *{line-height:1.2!important}
 </style>
 </head>
 <body>
 <div data-paper style="position: relative; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
 
-<div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
+<div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
 
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
 <a href="/" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
@@ -48,142 +49,167 @@ summary::-webkit-details-marker{display:none}
 </details>
 </header>
 
-<main style="max-width: 1180px; margin: 0 auto; padding: 64px 40px 72px 56px; display: flex; flex-direction: column; gap: 88px">
+<main style="max-width: 1180px; margin: 0 auto; padding: 56px 40px 56px 56px; display: flex; flex-direction: column; gap: 56px">
 
 <style>
-.howw{margin-top:28px}
-.lbl{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
-.howw ol{list-style:none;margin:0;padding:0}
-.howw li{font-size:17px}
-.howw li b{color:#BA2924;display:inline-block;width:28px}
-.jump{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:28px;padding-top:27px;border-top:1px solid #141414}
-.jump a{font-weight:600;font-size:16px;text-decoration:none;color:#141414}
-.jump a::after{content:" \2193";color:#BA2924}
-.jump a:hover{color:#BA2924}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
+.note-red{margin:0;font-family:Caveat,cursive;font-weight:700;font-size:24px;color:#BA2924}
 .sh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-.sh h2{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:32px;letter-spacing:-0.03em}
+.sh h2,.h2s{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:32px;letter-spacing:-0.03em}
+.h2s{font-size:24px;letter-spacing:-0.02em}
 .sh span{font-family:Caveat,cursive;font-size:24px;font-weight:700;color:#BA2924}
-.bg,#also{display:flex;flex-direction:column;gap:28px}
+.blk{display:flex;flex-direction:column;gap:28px}
+/* marquee */
+.orgs{display:flex;flex-direction:column;gap:14px;margin:-28px 0 -28px}
+.orgs-lbl{margin:0;font-weight:700;font-size:16px;color:#141414}
+.mq-wrap{position:relative;background:#FFFDF7;box-shadow:0 1px 2px rgba(0,0,0,.05),0 10px 24px rgba(0,0,0,.07);padding:6px 22px}
+.mq-wrap::before,.mq-wrap::after{content:"";position:absolute;top:-12px;width:84px;height:26px;background:rgba(243,236,220,.92);box-shadow:0 1px 2px rgba(0,0,0,.1);z-index:2}
+.mq-wrap::before{left:-18px;transform:rotate(-6deg)}
+.mq-wrap::after{right:-18px;transform:rotate(5deg)}
+.lg{display:flex;align-items:center;justify-content:center;width:100%;height:100%;background:none;border:0;padding:0;cursor:pointer}
+.lg:focus-visible{outline:2.5px solid #BA2924;outline-offset:2px}
+.lg.on img{outline:1.5px solid #BA2924;outline-offset:6px}
+.mq-info{margin:0;padding:4px 0 14px;font-size:16px;color:#333333;border-top:1px dashed #D9D2C3}
+.mq-info b{color:#141414}
+.mq{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);display:flex;touch-action:pan-x pan-y}
+.mq::-webkit-scrollbar{display:none}
+.mq.drag{cursor:grabbing}
+.mq:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
+.mq-track{list-style:none;margin:0;padding:14px 0;display:flex;align-items:center;flex:none}
+.mq-track li{flex:none;display:flex;align-items:center;justify-content:center;width:clamp(104px,10.5vw,132px);height:72px}
+.mq img{display:block;width:auto;mix-blend-mode:multiply;user-select:none}
+.mq-btn{position:absolute;right:0;top:-38px;background:none;border:0;padding:6px 0;font:inherit;font-size:14px;color:#141414;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.mq-btn:hover{color:#BA2924}
+/* selected work index */
+.idx{list-style:none;margin:0;padding:0;border-top:2px solid #141414}
+.idx li{display:grid;grid-template-columns:6% 34% minmax(0,1fr);column-gap:24px;align-items:start;padding:14px 0 13px;border-bottom:1px solid #141414}
+.idx .n{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:16px;color:#BA2924}
+.idx h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:18px;letter-spacing:-0.01em}
+.idx p{margin:0;font-size:16px;color:#333333}
+.idx li.lead{padding:28px 0 27px}
+.idx li.lead h3{font-size:24px;letter-spacing:-0.02em}
+.idx li.lead p{font-size:17px}
+/* graduate research */
+.grad{position:relative;max-width:760px;background:#FFFDF7;padding:56px 48px 48px;box-shadow:0 2px 4px rgba(0,0,0,.05),0 14px 30px rgba(0,0,0,.08);display:flex;flex-direction:column;gap:14px}
+.grad .tape{position:absolute;top:-13px;left:50%;width:110px;height:28px;margin-left:-55px;background:rgba(243,236,220,.92);box-shadow:0 1px 2px rgba(0,0,0,.1);transform:rotate(-3deg)}
+.grad h2{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:26px;line-height:1.2;letter-spacing:-0.02em}
+.grad p{margin:0;font-size:16px;line-height:1.6;color:#333333}
+.grad .lede{font-size:20px;line-height:1.5;color:#141414;margin:6px 0}
+.grad .note-red{font-size:26px}
+.grad .kw{font-size:15px;color:#555555;margin-top:6px}
+/* two-column rows: experience, tools */
+.two{list-style:none;margin:0;padding:0;border-top:2px solid #141414}
+.two > li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px;padding:28px 0 27px;border-bottom:1px solid #141414}
+.two h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
+.roles{display:flex;flex-direction:column;gap:28px}
+.rt{margin:0;font-weight:600;font-size:17px}
+.dur{font-weight:400;color:#555555;font-size:15px}
+.rd{margin:0;font-size:16px;color:#333333}
+.two-s > li{padding:14px 0 13px}
+.two-s h3{font-size:17px}
+.two-s p{margin:0;font-size:16px;color:#333333}
+/* education etc */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 56px}
-.cols h3{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;padding-bottom:13px;border-bottom:1px solid #141414}
-.rows{list-style:none;margin:14px 0 0;padding:0}
-.rows li{display:flex;flex-direction:column}
+.cols > div{display:flex;flex-direction:column;gap:14px}
+.rows{list-style:none;margin:0;padding:0;border-top:1px solid #141414}
+.rows li{display:flex;flex-direction:column;padding:14px 0 13px;border-bottom:1px solid #141414}
 .rows b{font-weight:600;font-size:16px}
-.rows span{font-size:15px}
-.rows li+li{margin-top:0}
-.also{list-style:none;margin:0;padding:27px 0 0;border-top:1px solid #141414;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:28px 56px}
-.also p{margin:0;font-size:15px}
-.also b{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:17px}
+.rows span{font-size:16px;color:#333333}
+.rows2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
+.also{list-style:none;margin:0;padding:0;border-top:1px solid #141414;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
+.also li{padding:14px 0 13px;border-bottom:1px solid #141414}
+.also p{margin:0;font-size:16px;color:#333333}
+.also b{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:17px;color:#141414}
+@media (max-width:760px){
+ .idx li{grid-template-columns:40px minmax(0,1fr);grid-template-areas:"n t" ". d"}
+ .idx .n{grid-area:n}.idx h3{grid-area:t}.idx p{grid-area:d}
+ .two > li{grid-template-columns:minmax(0,1fr);row-gap:14px}
+ .grad{padding:48px 24px 32px}
+ .mq-track li{width:28vw}
+ .mq-wrap{padding:6px 12px}.mq-wrap::before{left:-8px}.mq-wrap::after{right:-8px}
+}
+@media (prefers-reduced-motion:reduce){.mq img{transition:none}}
 </style>
 <section style="display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 32px; color: #BA2924">the day job&nbsp;—</p>
-<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(60px, 9vw, 128px); line-height: 0.9; letter-spacing: -0.05em">Evidence,<br>put to use<span style="color: #BA2924">.</span></h1>
-<p style="margin: 0; max-width: 680px; font-size: 19px; color: #141414">I lead research and strategy projects for governments, development partners and the private sector in Rwanda and across Africa. Before that, I worked in fundraising, partnerships and grants management.</p>
-<nav class="jump" aria-label="On this page"><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#background">Education &amp; more</a><a href="#also">Other work</a></nav>
+<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">Evidence,<br>put to use<span style="color: #BA2924">.</span></h1>
+<p style="margin: 28px 0 0; max-width: 680px; font-size: 19px; color: #141414">I lead research and strategy projects for governments, development partners and the private sector in Rwanda and across Africa. Before that, I worked in fundraising, partnerships and grants management.</p>
 </section>
 
-<section style="background: #141414; color: #FBFAF6; padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px">
-<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(30px, 3.6vw, 42px); line-height: 1; letter-spacing: -0.04em">Work with me<span style="color: #F2A39A">.</span></h2>
+<section class="orgs" aria-label="Organisations I’ve worked with and contributed to">
+<p class="orgs-lbl">Organisations I’ve worked with and contributed to</p>
+<div class="mq-wrap">
+<div class="mq" tabindex="0" aria-label="Logos, scrollable"><ul class="mq-track"><li><button type="button" class="lg" data-name="Vanguard Economics" data-desc="An economic research and advisory firm based in Kigali."><img src="/images/logos/vanguard-economics.png" alt="Vanguard Economics" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Google DeepMind" data-desc="Google’s artificial intelligence research lab."><img src="/images/logos/google-deepmind.png" alt="Google DeepMind" height="40" style="height:40px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Arizona State University" data-desc="EdPlus is Arizona State University’s unit for digital learning and online education."><img src="/images/logos/asu-edplus.png" alt="Arizona State University" height="48" style="height:48px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="EarthEnable" data-desc="A social enterprise that replaces dirt floors with affordable earthen floors in East Africa."><img src="/images/logos/earthenable.png" alt="EarthEnable" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="CREA" data-desc="A feminist human rights organisation."><img src="/images/logos/crea.png" alt="CREA" height="52" style="height:52px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Solid’Africa" data-desc="A Rwandan non-profit that provides meals to patients in public hospitals."><img src="/images/logos/solid-africa.png" alt="Solid’Africa" height="46" style="height:46px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="British Council" data-desc="The UK’s international organisation for cultural relations and educational opportunities."><img src="/images/logos/british-council.png" alt="British Council" height="42" style="height:42px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Lolwe" data-desc="An African literary magazine."><img src="/images/logos/lolwe.png" alt="Lolwe" height="40" style="height:40px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="SolarSPELL" data-desc="Solar-powered offline digital libraries from Arizona State University, for places with little or no internet."><img src="/images/logos/solarspell.png" alt="SolarSPELL" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="AFLIMBA" data-desc="A Rwandan social enterprise that trains rural women and girls as tailors and makes bags from upcycled denim."><img src="/images/logos/aflimba.png" alt="AFLIMBA" height="42" style="height:42px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="New Carbon Economy Consortium" data-desc="A research network working on carbon innovation and climate policy."><img src="/images/logos/new-carbon-economy.png" alt="New Carbon Economy Consortium" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Rwanda Women’s Network" data-desc="A Rwandan organisation supporting women and girls."><img src="/images/logos/rwandan-womens-network.png" alt="Rwanda Women’s Network" height="46" style="height:46px" loading="lazy" draggable="false"></button></li></ul><ul class="mq-track" aria-hidden="true"><li><button type="button" class="lg" data-name="Vanguard Economics" data-desc="An economic research and advisory firm based in Kigali." tabindex="-1"><img src="/images/logos/vanguard-economics.png" alt="Vanguard Economics" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Google DeepMind" data-desc="Google’s artificial intelligence research lab." tabindex="-1"><img src="/images/logos/google-deepmind.png" alt="Google DeepMind" height="40" style="height:40px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Arizona State University" data-desc="EdPlus is Arizona State University’s unit for digital learning and online education." tabindex="-1"><img src="/images/logos/asu-edplus.png" alt="Arizona State University" height="48" style="height:48px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="EarthEnable" data-desc="A social enterprise that replaces dirt floors with affordable earthen floors in East Africa." tabindex="-1"><img src="/images/logos/earthenable.png" alt="EarthEnable" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="CREA" data-desc="A feminist human rights organisation." tabindex="-1"><img src="/images/logos/crea.png" alt="CREA" height="52" style="height:52px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Solid’Africa" data-desc="A Rwandan non-profit that provides meals to patients in public hospitals." tabindex="-1"><img src="/images/logos/solid-africa.png" alt="Solid’Africa" height="46" style="height:46px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="British Council" data-desc="The UK’s international organisation for cultural relations and educational opportunities." tabindex="-1"><img src="/images/logos/british-council.png" alt="British Council" height="42" style="height:42px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Lolwe" data-desc="An African literary magazine." tabindex="-1"><img src="/images/logos/lolwe.png" alt="Lolwe" height="40" style="height:40px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="SolarSPELL" data-desc="Solar-powered offline digital libraries from Arizona State University, for places with little or no internet." tabindex="-1"><img src="/images/logos/solarspell.png" alt="SolarSPELL" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="AFLIMBA" data-desc="A Rwandan social enterprise that trains rural women and girls as tailors and makes bags from upcycled denim." tabindex="-1"><img src="/images/logos/aflimba.png" alt="AFLIMBA" height="42" style="height:42px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="New Carbon Economy Consortium" data-desc="A research network working on carbon innovation and climate policy." tabindex="-1"><img src="/images/logos/new-carbon-economy.png" alt="New Carbon Economy Consortium" height="44" style="height:44px" loading="lazy" draggable="false"></button></li><li><button type="button" class="lg" data-name="Rwanda Women’s Network" data-desc="A Rwandan organisation supporting women and girls." tabindex="-1"><img src="/images/logos/rwandan-womens-network.png" alt="Rwanda Women’s Network" height="46" style="height:46px" loading="lazy" draggable="false"></button></li></ul></div>
+<p class="mq-info" aria-live="polite" hidden></p>
+</div>
+</section>
+
+<section id="work" class="blk">
+<div class="sh"><h2>Selected work</h2><span>a few I’m particularly proud of</span></div>
+<ol data-rule class="idx"><li class="lead"><span class="n">01</span><h3>Rwanda Food Innovation Ecosystem Strategy 2026–2035</h3><p>Served as lead author and co-led the development of Rwanda’s Cabinet-approved ten-year strategy to position the country as Africa’s leading proof-of-concept platform for food systems innovation by 2035.</p></li><li><span class="n">02</span><h3>AI Policy, Trust and Safety Research Project</h3><p>Contributed policy and regulatory research to a Google DeepMind project examining trust, safety and responsible AI governance.</p></li><li><span class="n">03</span><h3>Education Landscape and LMS Assessment</h3><p>Served as lead analyst and co-authored a country assessment of education and learning management systems within a four-country study. Developed the Theory of Change narrative for the wider programme covering all ten countries.</p></li><li><span class="n">04</span><h3>National Youth Employment Policy Review</h3><p>Co-led Rwanda’s policy review and coordinated research activities for a multi-country study examining the effectiveness of employment policies and interventions for young women and marginalised youth in Africa.</p></li><li><span class="n">05</span><h3>Regional Non-Tariff Barriers Framework</h3><p>Coordinated research and stakeholder engagement to inform the development of a regional framework for reporting, monitoring and resolving non-tariff barriers in West Africa.</p></li><li><span class="n">06</span><h3>District Development Strategy</h3><p>Led the development of a strategy for a district in Rwanda’s Southern Province, translating national development priorities into a locally grounded plan informed by the district’s economic conditions and development needs.</p></li><li><span class="n">07</span><h3>Rwanda’s Digital Economy</h3><p>Authored a brief on Rwanda’s digital economy and presented the findings at the Mastercard Foundation Partnership Convening as part of the Young Impact Associates programme.</p></li><li><span class="n">08</span><h3>Parliamentarians’ Global Guide to Climate Change 2026–27</h3><p>Contributed research and co-authored insight briefs on carbon innovation for an international publication designed to inform parliamentary action on climate change.</p></li><li><span class="n">09</span><h3>Institutional Fundraising and Grant Portfolio Management</h3><p>Led EarthEnable’s grants management function, overseeing more than 30 active grants across proposal development, donor reporting, compliance and funder relations. Supervised junior grants staff.</p></li><li><span class="n">10</span><h3>Alumni Engagement and Needs Assessment</h3><p>Conducted research for Arizona State University’s Baobab platform to understand African alumni’s needs and transitions. Developed preliminary alumni personas, a needs assessment and a proposed Theory of Change to inform engagement strategies.</p></li></ol>
+</section>
+
+<section class="grad-wrap">
+<article class="grad">
+<div class="tape" aria-hidden="true"></div>
+<p class="note-red">a question I’m sitting with&nbsp;—</p>
+<h2>Touching Grass: The Ethics of GenAI in Knowledge Creation</h2>
+<p class="lede">“Go and be human,” an AI system advised humanity. The room found it profound. I wondered why “go and touch grass” had never received quite the same admiration.</p>
+<p>My graduate research at Arizona State University examines how AI-generated language about human experience comes to be recognised as meaningful or authoritative, and what this reveals about the relationship between language, lived experience and knowledge creation.</p>
+<p>Drawing on critical discourse analysis and poetic inquiry, the project explores what we risk losing when the production of language becomes detached from the people, places and experiences that give it meaning.</p>
+<p class="kw"><em>AI ethics · Knowledge creation · Technology and society</em></p>
+</article>
+</section>
+
+<section id="experience" class="blk">
+<div class="sh"><h2>Experience</h2></div>
+<ul data-rule class="two"><li><h3>Vanguard Economics</h3><div class="roles"><div class="role"><p class="rt">Independent Consultant</p><p class="rd">Regional trade policy research, stakeholder engagement and project coordination.</p></div><div class="role"><p class="rt">Analyst <span class="dur">· 1 yr</span></p><p class="rd">Led and contributed to research and strategy projects for governments, development partners and the private sector across Africa.</p></div><div class="role"><p class="rt">Young Impact Associate <span class="dur">· 11 mos</span></p><p class="rd">Monitoring, evaluation and learning fellowship in partnership with the Mastercard Foundation.</p></div></div></li><li><h3>Arizona State University, EdPlus</h3><div class="roles"><div class="role"><p class="rt">Strategic Management Assistant</p><p class="rd">Alumni research, needs assessment and engagement strategy for the Baobab platform.</p></div></div></li><li><h3>New Carbon Economy Consortium</h3><div class="roles"><div class="role"><p class="rt">Research Fellow, Strategic Projects <span class="dur">· 4 mos</span></p><p class="rd">Climate policy research, knowledge translation and the development of policy briefs.</p></div></div></li><li><h3>Solid’Africa</h3><div class="roles"><div class="role"><p class="rt">Senior Grant Writer <span class="dur">· 4 mos</span></p><p class="rd">Led grant writing and coordinated funding proposals, donor reporting and institutional fundraising materials.</p></div></div></li><li><h3>EarthEnable</h3><div class="roles"><div class="role"><p class="rt">Grant Manager <span class="dur">· 1 yr 4 mos</span></p><p class="rd">Led grant portfolio management, donor relations, compliance and the supervision of junior grants staff.</p></div><div class="role"><p class="rt">Grant Associate <span class="dur">· 1 yr 9 mos</span></p><p class="rd">Managed proposals, donor reporting, grant documentation and compliance.</p></div></div></li><li><h3>British Council</h3><div class="roles"><div class="role"><p class="rt">Rwanda Representative, New Narratives Programme <span class="dur">· 1 yr 1 mo</span></p><p class="rd">One of two participants selected to represent Rwanda in a programme exploring and reimagining narratives between Africa and the UK.</p></div></div></li></ul>
+</section>
+
+<section class="blk">
+<div class="cols">
+<div><h2 class="h2s">Education</h2><ul data-rule class="rows"><li><b>Graduate Studies in Global Technology and Development</b><span>Arizona State University</span></li><li><b>BA, Communications with Business Concentration</b><span>Southern New Hampshire University</span></li></ul></div>
+<div><h2 class="h2s">Honours</h2><ul data-rule class="rows"><li><b>Chevening Scholarship Awardee</b><span>UK Foreign, Commonwealth &amp; Development Office</span></li><li><b>Mastercard Foundation Scholar</b><span>Arizona State University</span></li></ul></div>
+</div>
+</section>
+
+<section class="blk">
+<h2 class="h2s">Certifications</h2>
+<ul data-rule class="rows rows2"><li><b>Integrating Gender Equality and Inclusion in High-Quality Research</b><span>PEP – Partnership for Economic Policy · 2026</span></li><li><b>Monitoring, Evaluation and Learning (MEL)</b><span>Vanguard Economics · 2025</span></li><li><b>Data Analytics</b><span>ALX Africa · 2024</span></li><li><b>The Women’s Business Creator</b><span>Academy for Women Entrepreneurs, St. Lucia · 2020</span></li></ul>
+</section>
+
+<section class="blk">
+<h2 class="h2s">Tools &amp; methods</h2>
+<ul data-rule class="two two-s"><li><h3>Research</h3><p>Policy analysis, literature reviews, qualitative and quantitative research, stakeholder consultations.</p></li><li><h3>Strategy &amp; evaluation</h3><p>Strategic planning, Theory of Change development, results frameworks, monitoring and evaluation.</p></li><li><h3>Technical tools</h3><p>R, ArcGIS Pro, Excel, AI-assisted analysis and workflow automation.</p></li></ul>
+</section>
+
+<section class="blk">
+<h2 class="h2s">Languages</h2>
+<ul data-rule class="rows rows2"><li><b>Kinyarwanda</b><span>Native</span></li><li><b>English</b><span>Full professional proficiency</span></li></ul>
+</section>
+
+<section id="also" class="blk">
+<div class="sh"><h2>Also</h2><span>the smaller pages</span></div>
+<ul data-rule class="also"><li><p><b>SolarSPELL</b><br>Project · Arizona State University</p><p>Curated open-access learning resources for solar-powered offline libraries.</p></li><li><p><b>Lolwe</b><br>Editorial Assistant</p><p>Reviewed and edited submissions for an African literary magazine.</p></li><li><p><b>CREA</b><br>Facilitator</p><p>Prepared discussion materials and facilitated conversations on gender equality, disability inclusion and human rights.</p></li><li><p><b>Rwanda Women’s Network</b><br>Grant Writer, Internship</p><p>Wrote grant proposals for programmes supporting women and girls.</p></li><li><p><b>Africa Evidence Network</b><br>Member</p><p>A pan-African network that strengthens the use of evidence in decision-making.</p></li></ul>
+</section>
+
+<section class="talk" style="background: #141414; color: #FBFAF6; padding: 18px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px">
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(24px, 2.6vw, 30px); line-height: 1; letter-spacing: -0.03em">A conversation, perhaps<span style="color: #F2A39A">?</span></h2>
 <details style="position: relative">
-<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; background: #FBFAF6; color: #141414; padding: 15px 26px; border-radius: 999px; font-weight: 500">
+<summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; background: #FBFAF6; color: #141414; padding: 12px 22px; border-radius: 999px; font-weight: 500">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6"></path></svg>
-Email me
-<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg>
+Email me&nbsp;↗
 </summary>
-<div style="position: absolute; top: calc(100% + 10px); right: 0; z-index: 5; min-width: 240px; background: #FFFFFF; color: #141414; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #F2A39A; display: flex; flex-direction: column">
+<div style="position: absolute; bottom: calc(100% + 10px); right: 0; z-index: 5; min-width: 240px; background: #FFFFFF; color: #141414; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #F2A39A; display: flex; flex-direction: column">
 <a href="mailto:hello@marayika.com" style="display: flex; align-items: center; gap: 10px; padding: 14px 18px; text-decoration: none; color: #141414; border-bottom: 1px solid #141414; font-weight: 500"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12l16-8-6 16-2-7z"></path></svg>Send an email</a>
 <button type="button" id="copy-email" style="display: flex; align-items: center; gap: 10px; padding: 14px 18px; background: none; border: 0; font: inherit; font-weight: 500; color: #141414; text-align: left; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg><span>Copy address</span></button>
 </div>
 </details>
 </section>
-
-<section id="work" style="display: flex; flex-direction: column; gap: 24px">
-<div style="display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap">
-<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 32px; line-height: 1; letter-spacing: -0.03em">Selected work</h2>
-<span style="font-family: Caveat, cursive; font-size: 24px; color: #BA2924">a few recent ones I’m proud of</span>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 14px">
-<article class="card" style="grid-column: 1 / -1; background: #FFFFFF; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #141414; padding: 20px 22px; display: flex; flex-direction: column; gap: 6px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">National strategy · Rwanda</p><h3 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 24px; line-height: 1.2; letter-spacing: -0.01em">Rwanda Food Innovation Ecosystem Strategy 2026–2035</h3><p style="margin: 0; font-size: 15px; color: #141414">Co-led and co-authored the Cabinet-approved ten-year framework. It sets out how to bring capital, knowledge and expertise together to position Rwanda as Africa’s leading proof-of-concept platform for food systems innovation by 2035.</p></article>
-<article class="card" style="background: #FFFFFF; border: 1.5px solid #141414; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">Education · Ethiopia</p><h3 style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.3">Education landscape and LMS assessment</h3><p style="margin: 0; font-size: 14px; color: #141414">Lead analyst for Ethiopia within a ten-country study of digital learning platforms and systems. Also wrote the theory of change for the whole programme.</p></article>
-<article class="card" style="background: #FFFFFF; border: 1.5px solid #141414; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">Policy review · Rwanda</p><h3 style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.3">National youth employment policy review</h3><p style="margin: 0; font-size: 14px; color: #141414">Co-led a review of national policy on youth employment.</p></article>
-<article class="card" style="background: #FFFFFF; border: 1.5px solid #141414; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">Trade · Regional</p><h3 style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.3">Non-tariff barriers framework</h3><p style="margin: 0; font-size: 14px; color: #141414">Coordinated a regional framework for reporting, monitoring and resolving non-tariff barriers.</p></article>
-<article class="card" style="background: #FFFFFF; border: 1.5px solid #141414; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">Local planning · Rwanda</p><h3 style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.3">Muhanga District Development Strategy</h3><p style="margin: 0; font-size: 14px; color: #141414">Led the district’s development strategy, translating Rwanda’s national priorities into district actions.</p></article>
-<article class="card" style="background: #FFFFFF; border: 1.5px solid #141414; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">Climate · Global</p><h3 style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.3">Parliamentarians’ Global Guide to Climate Change 2026–27</h3><p style="margin: 0; font-size: 14px; color: #141414">Contributed research and co-authored insight briefs on carbon innovation worldwide.</p></article>
-<article class="card" style="background: #FFFFFF; border: 1.5px solid #141414; padding: 16px 18px; display: flex; flex-direction: column; gap: 4px"><p style="margin: 0; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #BA2924; font-weight: 600">AI policy · Global</p><h3 style="margin: 0; font-weight: 600; font-size: 16px; line-height: 1.3">AI Policy, Trust and Safety Research Project</h3><p style="margin: 0; font-size: 14px; color: #141414">Contributed policy and regulatory research on trust, safety and responsible AI governance to a Google DeepMind research project.</p></article>
-</div>
-</section>
-
-<section id="experience" style="display: flex; flex-direction: column; gap: 20px">
-<style>
-.xps{display:flex;flex-direction:column;border-top:1px solid #141414;max-width:820px}
-.xp{padding:28px 0 27px;border-bottom:1px solid #141414}
-.xp h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:22px;letter-spacing:-0.01em}
-.xp p{margin:0}
-.xp-m{font-size:15px;color:#141414}
-.xp-d{font-size:16px;color:#141414;max-width:66ch}
-.xp > .xp-d{margin-top:0}
-.xp ul{list-style:none;margin:28px 0 0;padding:0 0 0 32px;position:relative;display:flex;flex-direction:column;gap:28px}
-.xp ul::before{content:"";position:absolute;left:5px;top:14px;bottom:14px;width:2px;background:#141414;opacity:.18}
-.xp-t{position:relative;font-family:'Plus Jakarta Sans', sans-serif;font-weight:600;font-size:18px}
-.xp-t::before{content:"";position:absolute;left:-32px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#BA2924}
-.xp li .xp-d{margin-top:0}
-</style>
-<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 32px; line-height: 1; letter-spacing: -0.03em">Experience</h2>
-<div class="xps" data-rule>
-<article class="xp">
-<h3>Vanguard Economics</h3><p class="xp-m"><span data-since="2025-02">1 yr 10 mos</span></p>
-<ul>
-<li><p class="xp-t">Independent Consultant</p><p class="xp-m">Contract · <span data-since="2026-12">1 mo</span></p></li>
-<li><p class="xp-t">Analyst</p><p class="xp-m">1 yr</p><p class="xp-d">Coordinated a regional framework on non-tariff barriers to trade across ECOWAS, deputy-led a 17-person team reviewing Rwanda’s youth employment policy, and led 49 consultations with young people, government and development partners.</p></li>
-<li><p class="xp-t">Young Impact Associate</p><p class="xp-m">11 mos</p><p class="xp-d">Monitoring, Evaluation and Learning programme with the Mastercard Foundation.</p></li>
-</ul>
-</article>
-<article class="xp">
-<h3>Strategic Management Assistant</h3><p class="xp-m">EdPlus at Arizona State University · Part-time · <span data-since="2026-11">2 mos</span></p>
-<p class="xp-d">Supporting strategic planning, research and programme innovation for Baobab, a Mastercard Foundation initiative in partnership with Arizona State University, with a focus on alumni engagement, inclusion and partnerships.</p>
-</article>
-<article class="xp">
-<h3>Research Fellow, Strategic Projects</h3><p class="xp-m">New Carbon Economy Consortium · 4 mos</p>
-<p class="xp-d">Contributed research to the Parliamentarians’ Global Guide to Climate Change and co-authored insight briefs.</p>
-</article>
-<article class="xp">
-<h3>Senior Grant Writer</h3><p class="xp-m">Solid’Africa · 4 mos</p>
-<p class="xp-d">Led the grant-writing function and coordinated proposals, donor reporting and funding materials.</p>
-</article>
-<article class="xp">
-<h3>EarthEnable</h3><p class="xp-m">3 yrs 1 mo</p>
-<ul>
-<li><p class="xp-t">Grant Manager</p><p class="xp-m">1 yr 4 mos</p><p class="xp-d">Led the grants function and managed a portfolio of more than 30 active grants, from proposals and donor reporting to compliance and funder relationships. Supervised junior grants staff.</p></li>
-<li><p class="xp-t">Grant Associate</p><p class="xp-m">1 yr 9 mos</p><p class="xp-d">Managed proposals, donor reporting, grant records and compliance.</p></li>
-</ul>
-</article>
-<article class="xp">
-<h3>Rwanda Representative (Research Contributor), New Narratives Programme</h3><p class="xp-m">British Council · 1 yr 1 mo</p>
-<p class="xp-d">One of two participants representing Rwanda. Researched narratives between Africa and the UK, then co-created and pitched alternatives.</p>
-</article>
-</div>
-</section>
-
-<section id="background" class="bg">
-<div class="sh"><h2>Education &amp; more</h2></div>
-<div class="cols">
-<div><h3>Education</h3><ul class="rows"><li><b>MSc, Global Technology and Development</b><span>Arizona State University</span></li><li><b>BA, Communications with Business Concentration</b><span>Southern New Hampshire University</span></li></ul></div>
-<div><h3>Honours</h3><ul class="rows"><li><b>Chevening Scholarship Awardee</b><span>UK Foreign, Commonwealth &amp; Development Office</span></li><li><b>Mastercard Foundation Scholar</b><span>Arizona State University</span></li></ul></div>
-<div><h3>Certifications</h3><ul class="rows"><li><b>Integrating Gender Equality and Inclusion in High-Quality Research</b><span>PEP – Partnership for Economic Policy · 2026</span></li><li><b>Monitoring, Evaluation and Learning (MEL)</b><span>Vanguard Economics · 2025</span></li><li><b>Data Analytics</b><span>ALX Africa · 2024</span></li><li><b>The Women’s Business Creator</b><span>Academy for Women Entrepreneurs, St. Lucia · 2020</span></li></ul></div>
-<div><h3>Languages</h3><ul class="rows"><li><b>Kinyarwanda</b><span>Native</span></li><li><b>English</b><span>Full professional proficiency</span></li><li><b>French</b><span>Basic</span></li></ul></div>
-<div><h3>Memberships</h3><ul class="rows"><li><b>Africa Evidence Network</b><span>Member</span></li></ul></div>
-</div>
-</section>
-
-<section id="also">
-<div class="sh"><h2>Other work</h2><span>the smaller pages</span></div>
-<ul class="also"><li><p><b>SolarSPELL</b> · Project · Arizona State University</p><p>Curated open-access learning resources for solar-powered offline libraries.</p></li><li><p><b>Lolwe</b> · Editorial Assistant</p><p>Reviewed and edited submissions for an African literary magazine.</p></li><li><p><b>CREA</b> · Facilitator</p><p>Prepared discussion materials and facilitated conversations on gender equality, disability inclusion and human rights.</p></li><li><p><b>Rwanda Women’s Network</b> · Grant Writer</p><p>Wrote grant proposals for programmes supporting women and girls.</p></li></ul>
-</section>
 </main>
 
-<footer style="max-width: 1180px; margin: 0 auto; padding: 0 40px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #141414">
-<p style="margin: 0">© 2026 marayika · Kigali, Rwanda</p>
+<footer style="max-width: 1180px; margin: 0 auto; padding: 0 40px 56px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #141414">
+<p style="margin: 0; color: #555555">© <span id="year">2026</span> marayika. · Kigali, Rwanda</p>
 <a href="/" style="color: #141414">← Back to home</a>
 </footer>
 </div>
@@ -212,12 +238,45 @@ el.textContent=o.join(' ');});
 })();
 </script>
 <script>
+(function(){
+var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+var mq=document.querySelector('.mq');if(!mq)return;
+var track=mq.querySelector('.mq-track'),W=0,pos=0,last=0,hover=false,focus=false,user=false,drag=null;
+var paused=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function measure(){W=track.getBoundingClientRect().width;if(!pos)pos=W;}
+function wrap(){if(W<=0)return;while(pos<=0)pos+=W;while(pos>=W*2)pos-=W;}
+function tick(t){var dt=last?Math.min(t-last,64):0;last=t;
+if(!paused&&!hover&&!focus&&!user&&!open&&W>0){pos-=W/50000*dt;wrap();mq.scrollLeft=pos;}
+requestAnimationFrame(tick);}
+mq.addEventListener('scroll',function(){if(user||drag){pos=mq.scrollLeft;var p0=pos;wrap();if(p0!==pos)mq.scrollLeft=pos;}});
+mq.addEventListener('mouseenter',function(){hover=true;});mq.addEventListener('mouseleave',function(){hover=false;});
+mq.addEventListener('focusin',function(){focus=true;});mq.addEventListener('focusout',function(){focus=false;});
+var ut;function touched(){user=true;clearTimeout(ut);ut=setTimeout(function(){user=false;pos=mq.scrollLeft;},1200);}
+mq.addEventListener('touchstart',touched,{passive:true});mq.addEventListener('touchmove',touched,{passive:true});mq.addEventListener('wheel',touched,{passive:true});
+var moved=0,info=document.querySelector('.mq-info'),open=null;
+mq.addEventListener('pointerdown',function(e){moved=0;if(e.pointerType!=='mouse')return;drag={x:e.clientX,s:mq.scrollLeft,id:e.pointerId,cap:false};});
+mq.addEventListener('pointermove',function(e){if(!drag)return;moved=Math.max(moved,Math.abs(e.clientX-drag.x));if(moved>5&&!drag.cap){drag.cap=true;mq.classList.add('drag');mq.setPointerCapture(drag.id);}if(drag.cap)mq.scrollLeft=drag.s-(e.clientX-drag.x);});
+function end(){if(!drag)return;drag=null;mq.classList.remove('drag');pos=mq.scrollLeft;}
+mq.addEventListener('click',function(e){var b=e.target.closest('.lg');if(!b||moved>5)return;
+var name=b.dataset.name;mq.querySelectorAll('.lg.on').forEach(function(x){x.classList.remove('on');});
+if(open===name){open=null;info.hidden=true;hover=false;return;}
+open=name;mq.querySelectorAll('.lg').forEach(function(x){if(x.dataset.name===name)x.classList.add('on');});
+info.textContent='';var t=document.createElement('b');t.textContent=name;info.appendChild(t);
+if(b.dataset.desc){info.appendChild(document.createTextNode(' — '+b.dataset.desc));}
+info.hidden=false;});
+mq.addEventListener('pointerup',end);mq.addEventListener('pointercancel',end);
+mq.addEventListener('keydown',function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();touched();mq.scrollBy({left:e.key==='ArrowRight'?160:-160,behavior:'smooth'});}});
+addEventListener('load',function(){measure();mq.scrollLeft=pos;});addEventListener('resize',function(){var r=W?pos/W:1;measure();pos=W*r;mq.scrollLeft=pos;});
+measure();mq.scrollLeft=pos;requestAnimationFrame(tick);
+})();
+</script>
+<script>
 /* Rest the first line of every piece of writing on the nearest grid line. */
 (function(){
 var G=28,paper=document.querySelector('[data-paper]');if(!paper)return;
 function blocks(){var out=[],seen=new Set(),w=document.createTreeWalker(paper,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return /\S/.test(n.nodeValue)?1:3}}),n;
 while(n=w.nextNode()){var e=n.parentElement;while(e&&e!==paper&&getComputedStyle(e).display==='inline')e=e.parentElement;
-if(!e||e===paper||seen.has(e)||e.closest('svg,figure,.card,[aria-hidden="true"]'))continue;seen.add(e);out.push([e,n]);}
+if(!e||e===paper||seen.has(e)||e.closest('svg,figure,.card,.grad,.orgs,.talk,[aria-hidden="true"]'))continue;seen.add(e);out.push([e,n]);}
 return out.filter(function(p){for(var a=p[0].parentElement;a&&a!==paper;a=a.parentElement)if(seen.has(a))return false;return true;});}
 function snap(){var list=blocks(),top,rules=paper.querySelectorAll('[data-rule]');list.forEach(function(p){p[0].style.translate='';});rules.forEach(function(r){r.style.translate='';});top=paper.getBoundingClientRect().top;
 rules.forEach(function(r){var y=r.getBoundingClientRect().top-top,d=Math.round(y/G)*G-y;if(Math.abs(d)>.3)r.style.translate='0 '+d.toFixed(2)+'px';});
