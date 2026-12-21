@@ -13,7 +13,7 @@ permalink: /diary/
 <meta property="og:image" content="https://marayika.com/images/ange.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Inter:ital,wght@0,400;0,500;0,600;1,400&amp;family=Caveat:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=Caveat:wght@500;700&amp;display=swap">
 <style>
 body{margin:0;background:#FBFAF6}
 a{color:#141414}a:hover{color:#BA2924}
@@ -34,9 +34,9 @@ summary::-webkit-details-marker{display:none}
 .es-ph{display:flex;align-items:flex-end;aspect-ratio:16/10;background:#F4CFC9;padding:10px;font-family:Caveat,cursive;font-weight:700;font-size:20px;line-height:1.05}
 .es-b{display:flex;flex-direction:column;gap:4px;min-width:0}
 .es-m{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#555555}
-.es-m b{font-family:'Plus Jakarta Sans',sans-serif;font-size:15px;letter-spacing:0;color:#BA2924}
+.es-m b{font-family:'IM Fell English', Georgia, serif;font-size:15px;letter-spacing:0;color:#BA2924}
 .es-m i{font-style:normal;font-family:Caveat,cursive;font-weight:700;font-size:20px;letter-spacing:0;text-transform:none;color:#BA2924}
-.es-t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:20px;line-height:1.25;letter-spacing:-0.01em}
+.es-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:20px;line-height:1.25;letter-spacing:-0.01em}
 .es-t span{color:#BA2924}
 .es-s{font-size:16px;line-height:1.5;color:#333333;max-width:640px}
 .essay:hover .es-t{color:#BA2924}.essay:hover .es-c{transform:translateY(-2px)}
@@ -60,27 +60,34 @@ summary::-webkit-details-marker{display:none}
 .lb::backdrop{background:rgba(20,20,20,.82)}
 .lb{overflow:visible}
 .lb img{display:block;box-sizing:border-box;max-width:min(92vw,1000px);max-height:84vh;width:auto;height:auto;margin:0 auto;background:#FFFFFF;padding:8px}
-.lb button{display:block;margin:10px auto 0;font-family:Inter,system-ui,sans-serif;font-size:15px;font-weight:600;padding:8px 18px;border:0;background:#FBFAF6;color:#141414;cursor:pointer}
+.lb button{display:block;margin:10px auto 0;font-family:'IM Fell English', Georgia, serif;font-size:15px;font-weight:600;padding:8px 18px;border:0;background:#FBFAF6;color:#141414;cursor:pointer}
 </style>
 <style id="ink">
 /* handwritten notes look like ink from a pen */
 :is([style*="font-family: Caveat"],.note-red,.sh span,.bye,.more,.es-m i,.intro){filter:url(#ink);text-shadow:0 0 .5px rgba(186,41,36,.55),.35px .25px .2px rgba(186,41,36,.28)}
 </style>
+<style id="fell">
+/* IM Fell English everywhere except the handwritten notes */
+body{font-family:'IM Fell English',Georgia,serif}
+:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.53}
+:is(h1,h2,h3,.t,.pub-t,.es-t,.al-n,.tg-t,.xo h3,.pc h3){letter-spacing:0 !important}
+input,button,select,textarea{font-family:'IM Fell English',Georgia,serif}
+</style>
 </head>
 <body>
-<div style="position: relative; min-height: 100vh; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
+<div style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
 
 <div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
 
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
-<a href="/" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
+<a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
 <details style="position: relative">
 <summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1.5px solid #141414; background: #FFFFFF; box-shadow: 3px 3px 0 #141414"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
 <nav aria-label="Main" style="position: absolute; right: 0; top: calc(100% + 10px); z-index: 20; min-width: 240px; background: #FFFFFF; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #141414; display: flex; flex-direction: column">
-<a href="/portfolio/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio</a>
-<a href="/diary/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
-<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
-<a href="/contact/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact</a>
+<a href="/portfolio/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio</a>
+<a href="/diary/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
+<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
+<a href="/contact/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact</a>
 </nav>
 </details>
 </header>
@@ -89,8 +96,8 @@ summary::-webkit-details-marker{display:none}
 
 <section style="display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 34px; color: #BA2924">the other pages&nbsp;—</p>
-<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">diary<span style="color: #BA2924">.</span></h1>
-<p style="margin: 8px 0 0; max-width: 560px; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 26px; line-height: 1.28; letter-spacing: -0.01em">Poetry, essays, <span style="white-space: nowrap">images and memory.</span></p>
+<h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">diary<span style="color: #BA2924">.</span></h1>
+<p style="margin: 8px 0 0; max-width: 560px; font-family: 'IM Fell English', Georgia, serif; font-size: 26px; line-height: 1.28; letter-spacing: -0.01em">Poetry, essays, <span style="white-space: nowrap">images and memory.</span></p>
 <div style="display: flex; flex-wrap: wrap; gap: 10px; padding-top: 6px"><button type="button" class="chip" data-filter="all" aria-pressed="true" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #141414; color: #FBFAF6">All</button><button type="button" class="chip" data-filter="Poetry" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Poetry</button><button type="button" class="chip" data-filter="Essay" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Essays</button><button type="button" class="chip" data-filter="Gallery" aria-pressed="false" style="border: 1.5px solid #141414; border-radius: 999px; padding: 8px 18px; font: inherit; font-size: 14px; cursor: pointer; background: #FFFFFF; color: #141414">Gallery</button></div>
 </section>
 
@@ -104,8 +111,8 @@ summary::-webkit-details-marker{display:none}
 </figure>
 <div style="flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 14px"><span style="font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: #555555">{{ post.data.category }}</span></p>
-<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em">{{ post.data.title }}</h2>
-{% if post.data.subtitle %}<p style="margin: 0; max-width: 520px; font-family: Inter, system-ui, sans-serif; font-size: 19px; line-height: 1.45; color: #333333">{{ post.data.subtitle }}</p>{% endif %}
+<h2 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: clamp(26px, 3vw, 36px); line-height: 1.1; letter-spacing: -0.02em">{{ post.data.title }}</h2>
+{% if post.data.subtitle %}<p style="margin: 0; max-width: 520px; font-family: 'IM Fell English', Georgia, serif; font-size: 19px; line-height: 1.45; color: #333333">{{ post.data.subtitle }}</p>{% endif %}
 </div>
 </div>{% else %}<a href="{{ post.data.link }}" target="_blank" rel="noopener" data-category="{{ post.data.category }}" class="entry essay">
 <span class="es-c">{% if post.data.cover %}<img loading="lazy" decoding="async" src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}">{% else %}<span class="es-ph">{{ post.data.title }}</span>{% endif %}</span>
@@ -124,7 +131,7 @@ summary::-webkit-details-marker{display:none}
 </div>
 <div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px">
 <p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: clamp(32px, 4vw, 42px); line-height: 1.05; color: #BA2924">get new pages by email&nbsp;—</p>
-<p style="margin: 0; max-width: 420px; font-family: Inter, system-ui, sans-serif; font-size: 20px; line-height: 1.5; color: #333333">When a new page is ready, it comes to you like a letter.</p>
+<p style="margin: 0; max-width: 420px; font-family: 'IM Fell English', Georgia, serif; font-size: 20px; line-height: 1.5; color: #333333">When a new page is ready, it comes to you like a letter.</p>
 </div>
 <div style="flex: 1 1 320px; max-width: 460px; min-width: 0">
 <form class="sub" action="https://marayika.substack.com/subscribe" method="get" target="_blank">

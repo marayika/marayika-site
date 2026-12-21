@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://marayika.com/images/ange.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&amp;family=Inter:wght@400;500&amp;family=Caveat:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=Caveat:wght@500;700&amp;display=swap">
 <style>
 body{margin:0;background:#FBFAF6}
 a{color:#141414}a:hover{color:#BA2924}
@@ -27,26 +27,33 @@ summary::-webkit-details-marker{display:none}
 /* handwritten notes look like ink from a pen */
 :is([style*="font-family: Caveat"],.note-red,.sh span,.bye,.more,.es-m i,.intro){filter:url(#ink);text-shadow:0 0 .5px rgba(186,41,36,.55),.35px .25px .2px rgba(186,41,36,.28)}
 </style>
+<style id="fell">
+/* IM Fell English everywhere except the handwritten notes */
+body{font-family:'IM Fell English',Georgia,serif}
+:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.53}
+:is(h1,h2,h3,.t,.pub-t,.es-t,.al-n,.tg-t,.xo h3,.pc h3){letter-spacing:0 !important}
+input,button,select,textarea{font-family:'IM Fell English',Georgia,serif}
+</style>
 </head>
 <body>
-<div style="position: relative; min-height: 100vh; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; overflow: hidden">
+<div style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; overflow: hidden">
 
 <div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
 
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
-<a href="/" style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
+<a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 800; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
 <details style="position: relative">
 <summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1.5px solid #141414; background: #FFFFFF; box-shadow: 3px 3px 0 #141414"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
 <nav aria-label="Main" style="position: absolute; right: 0; top: calc(100% + 10px); z-index: 20; min-width: 240px; background: #FFFFFF; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #141414; display: flex; flex-direction: column">
-<a href="/portfolio/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio</a>
-<a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
-<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
-<a href="/contact/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
+<a href="/portfolio/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio</a>
+<a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
+<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
+<a href="/contact/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
 </nav>
 </details>
 </header>
 
-<main style="max-width: 1180px; margin: 0 auto; padding: 96px 40px 96px 56px; display: flex; flex-direction: column; gap: 18px"><p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 34px; color: #BA2924">wrong page —</p><h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: clamp(64px, 10vw, 128px); line-height: 0.9; letter-spacing: -0.05em">404<span style="color: #BA2924">.</span></h1><p style="margin: 0">This page is not in the notebook.</p><a href="/" style="font-weight: 500">← Back to home</a></main>
+<main style="max-width: 1180px; margin: 0 auto; padding: 96px 40px 96px 56px; display: flex; flex-direction: column; gap: 18px"><p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 34px; color: #BA2924">wrong page —</p><h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 800; font-size: clamp(64px, 10vw, 128px); line-height: 0.9; letter-spacing: -0.05em">404<span style="color: #BA2924">.</span></h1><p style="margin: 0">This page is not in the notebook.</p><a href="/" style="font-weight: 500">← Back to home</a></main>
 
 <footer style="max-width: 1180px; margin: 0 auto; padding: 24px 40px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #5A564F">
 <p style="margin: 0">© 2026 marayika · Kigali, Rwanda</p>

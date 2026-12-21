@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://marayika.com/images/ange.jpg">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=Caveat:wght@500;700&amp;display=swap">
 <style>
 body{margin:0;background:#FBFAF6}
 a{color:#141414}a:hover{color:#BA2924}
@@ -34,21 +34,28 @@ summary::-webkit-details-marker{display:none}
 /* handwritten notes look like ink from a pen */
 :is([style*="font-family: Caveat"],.note-red,.sh span,.bye,.more,.es-m i,.intro){filter:url(#ink);text-shadow:0 0 .5px rgba(186,41,36,.55),.35px .25px .2px rgba(186,41,36,.28)}
 </style>
+<style id="fell">
+/* IM Fell English everywhere except the handwritten notes */
+body{font-family:'IM Fell English',Georgia,serif}
+:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.53}
+:is(h1,h2,h3,.t,.pub-t,.es-t,.al-n,.tg-t,.xo h3,.pc h3){letter-spacing:0 !important}
+input,button,select,textarea{font-family:'IM Fell English',Georgia,serif}
+</style>
 </head>
 <body>
-<div data-paper style="position: relative; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
+<div data-paper style="position: relative; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
 
 <div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
 
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
-<a href="/" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
+<a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
 <details style="position: relative">
 <summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1.5px solid #141414; background: #FFFFFF; box-shadow: 3px 3px 0 #141414"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
 <nav aria-label="Main" style="position: absolute; right: 0; top: calc(100% + 10px); z-index: 20; min-width: 240px; background: #FFFFFF; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #141414; display: flex; flex-direction: column">
-<a href="/portfolio/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
-<a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
-<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
-<a href="/contact/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact</a>
+<a href="/portfolio/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
+<a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
+<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
+<a href="/contact/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact</a>
 </nav>
 </details>
 </header>
@@ -59,7 +66,7 @@ summary::-webkit-details-marker{display:none}
 html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .note-red{margin:0;font-family:Caveat,cursive;font-weight:700;font-size:24px;color:#BA2924}
 .sh{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
-.sh h2,.h2s{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:32px;letter-spacing:-0.03em}
+.sh h2,.h2s{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:32px;letter-spacing:-0.03em}
 .h2s{font-size:24px;letter-spacing:-0.02em}
 .sh span{font-family:Caveat,cursive;font-size:24px;font-weight:700;color:#BA2924}
 .blk{display:flex;flex-direction:column;gap:28px}
@@ -87,8 +94,8 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 /* selected work index */
 .idx{list-style:none;margin:0;padding:0;border-top:2px solid #141414}
 .idx li{display:grid;grid-template-columns:6% 34% minmax(0,1fr);column-gap:24px;align-items:start;padding:14px 0 13px;border-bottom:1px solid #141414}
-.idx .n{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:16px;color:#BA2924}
-.idx h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:18px;letter-spacing:-0.01em}
+.idx .n{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:16px;color:#BA2924}
+.idx h3{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:18px;letter-spacing:-0.01em}
 .idx p{margin:0;font-size:16px;color:#333333}
 .idx li.lead{padding:28px 0 27px}
 .idx li.lead h3{font-size:24px;letter-spacing:-0.02em}
@@ -96,7 +103,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 /* two-column rows: experience, tools */
 .two{list-style:none;margin:0;padding:0;border-top:2px solid #141414}
 .two > li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);column-gap:32px;padding:28px 0 27px;border-bottom:1px solid #141414}
-.two h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
+.two h3{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
 .roles{display:flex;flex-direction:column;gap:28px}
 .rt{margin:0;font-weight:600;font-size:17px}
 .dur{font-weight:400;color:#555555;font-size:15px}
@@ -121,7 +128,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .also{list-style:none;margin:0;padding:0;border-top:1px solid #141414;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));column-gap:56px}
 .also li{padding:14px 0 13px;border-bottom:1px solid #141414}
 .also p{margin:0;font-size:16px;color:#333333}
-.also b{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:17px;color:#141414}
+.also b{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:17px;color:#141414}
 @media (max-width:760px){
  .idx li{grid-template-columns:40px minmax(0,1fr);grid-template-areas:"n t" ". d"}
  .idx .n{grid-area:n}.idx h3{grid-area:t}.idx p{grid-area:d}
@@ -139,18 +146,18 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .pcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
 .pc{padding:24px 26px 26px;display:flex;flex-direction:column;gap:8px}
 .pc-l{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#BA2924}
-.pc h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em;color:#141414}
+.pc h3{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:20px;letter-spacing:-0.01em;color:#141414}
 .pc-d{margin:0;font-size:16px;color:#333333}
 .how{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px 48px;align-items:start;padding:28px 0}
 .how-h{display:flex;flex-direction:column;gap:4px}
-.how-h h2{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:24px;letter-spacing:-0.02em}
+.how-h h2{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:24px;letter-spacing:-0.02em}
 .how-q{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.how-q li{font-family:'Plus Jakarta Sans', sans-serif;font-weight:600;font-size:18px;color:#141414}
+.how-q li{font-family:'IM Fell English', Georgia, serif;font-weight:600;font-size:18px;color:#141414}
 .how-q b{display:block;color:#BA2924;font-size:16px}
 .xp-panel{padding:8px 32px}
 .xo{padding:26px 0;border-bottom:1px dashed #D9D2C3}
 .xo:last-child{border-bottom:0}
-.xo h3{margin:0;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
+.xo h3{margin:0;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
 .xo-m{margin:2px 0 0;font-size:15px;color:#555555}
 .xo-m b{color:#141414;font-weight:600}
 .xo > .xr-d{margin-top:8px}
@@ -167,13 +174,13 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .deg-t{font-weight:600;font-size:17px;color:#141414}
 .deg-s{font-size:16px;color:#333333}
 .tg{margin-top:14px;padding:4px 0 4px 20px;border-left:2px solid #BA2924;display:flex;flex-direction:column;gap:2px}
-.tg-t{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:17px;color:#141414}
+.tg-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:17px;color:#141414}
 .tg-m{font-size:14px;font-weight:600;color:#BA2924}
 .tg-d{font-size:16px;color:#333333;margin-top:6px !important}
 .tg-k{font-size:15px;color:#555555;margin-top:6px !important}
 .tg-k b{color:#141414;font-weight:600}
 .kit{padding:28px 32px;display:grid;gap:28px}
-.kh{margin:0 0 10px;font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
+.kh{margin:0 0 10px;font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:20px;letter-spacing:-0.01em}
 .g2,.g3{list-style:none;margin:0;padding:0;display:grid;gap:14px 40px}
 .g2{grid-template-columns:repeat(2,minmax(0,1fr))}
 .g3{grid-template-columns:repeat(3,minmax(0,1fr))}
@@ -185,10 +192,10 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .alh{margin:0 0 8px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:#141414}
 .al ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
 .al li{display:flex;flex-direction:column}
-.al li b{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:16px;color:#141414}
+.al li b{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:16px;color:#141414}
 .al li span{font-size:15px;color:#555555}
 .al p{margin:0}
-.al-n{font-family:'Plus Jakarta Sans', sans-serif;font-weight:700;font-size:17px;color:#141414}
+.al-n{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:17px;color:#141414}
 .al-r{font-size:15px;color:#BA2924;font-weight:600}
 .al-d{font-size:16px;color:#333333}
 @media (max-width:760px){
@@ -233,7 +240,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .tl li:not(:last-child)::after{content:"";position:absolute;left:-23px;top:13px;height:calc(100% + 18px);width:2px;background:#BA2924;opacity:.45}
 .tg summary{list-style:none;cursor:pointer;display:flex;flex-direction:column;gap:2px}
 .tg summary::-webkit-details-marker{display:none}
-.tg-t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:16px;color:#141414}
+.tg-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:16px;color:#141414}
 .tg-m{font-size:14px;font-weight:600;color:#BA2924}
 .tg-m i{font-style:normal;font-weight:500;color:#555555;margin-left:8px;text-decoration:underline;text-underline-offset:3px}
 .tg-m i::after{content:" \2193"}
@@ -257,7 +264,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 .pub-c img{display:block;width:100%;height:auto;aspect-ratio:600/849;object-fit:contain}
 a.pub-c:hover,a.pub-c:focus-visible{transform:translateY(-3px);box-shadow:0 2px 4px rgba(0,0,0,.08),0 14px 28px rgba(0,0,0,.12)}
 a.pub-c:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
-.pub-t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:15px;line-height:1.35 !important;color:#141414}
+.pub-t{font-family:'IM Fell English', Georgia, serif;font-weight:700;font-size:15px;line-height:1.35 !important;color:#141414}
 .pub-r{font-size:14px;color:#555555}
 .pub-l{font-size:14px;font-weight:600;color:#BA2924;text-decoration:underline;text-underline-offset:3px;margin-top:2px}
 .pub-l:hover{color:#141414}
@@ -278,7 +285,7 @@ a.pub-c:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
 
 <section style="display: flex; flex-direction: column; gap: 18px">
 <p style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 32px; color: #BA2924">the day job&nbsp;—</p>
-<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">Evidence,<br>put to use<span style="color: #BA2924">.</span></h1>
+<h1 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">Evidence,<br>put to use<span style="color: #BA2924">.</span></h1>
 <p style="margin: 28px 0 0; max-width: 940px; font-size: 19px; color: #141414">I lead research and strategy projects for governments, development partners and the private sector in Rwanda and across Africa. Before that, I worked in fundraising, partnerships and grants management.</p>
 </section>
 
@@ -335,7 +342,7 @@ a.pub-c:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
 </div>
 
 <section class="talk" style="background: #141414; color: #FBFAF6; padding: 18px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px 24px">
-<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(24px, 2.6vw, 30px); line-height: 1; letter-spacing: -0.03em">A conversation, perhaps<span style="color: #F2A39A">?</span></h2>
+<h2 style="margin: 0; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(24px, 2.6vw, 30px); line-height: 1; letter-spacing: -0.03em">A conversation, perhaps<span style="color: #F2A39A">?</span></h2>
 <details style="position: relative">
 <summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 12px; white-space: nowrap; background: #FBFAF6; color: #141414; padding: 12px 22px; border-radius: 999px; font-weight: 500">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5h17v11h-17zM4 7l8 6 8-6"></path></svg>

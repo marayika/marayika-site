@@ -20,7 +20,7 @@
 <meta name="twitter:image" content="https://marayika.com/images/og-home.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=Caveat:wght@500;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;family=Caveat:wght@500;700&amp;display=swap">
 <style>
 body{margin:0;background:#FBFAF6}
 a{color:#141414}a:hover{color:#BA2924}
@@ -43,8 +43,8 @@ details[open] > nav{animation:menu-in .2s ease-out}
 /* contents */
 .toc{display:flex;flex-direction:column;border-top:2px solid #141414}
 .toc a{display:grid;grid-template-columns:56px 200px minmax(0,1fr) 26px;column-gap:16px;align-items:center;padding:28px 0 27px;border-bottom:1px solid #141414;text-decoration:none;color:#141414}
-.toc .n{font-family:'Plus Jakarta Sans',sans-serif;font-size:18px;font-weight:700;color:#BA2924}
-.toc .t{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:24px;letter-spacing:-0.02em;transition:color .2s ease}
+.toc .n{font-family:'IM Fell English', Georgia, serif;font-size:18px;font-weight:700;color:#BA2924}
+.toc .t{font-family:'IM Fell English', Georgia, serif;font-weight:600;font-size:24px;letter-spacing:-0.02em;transition:color .2s ease}
 .toc .d{font-size:16px;font-weight:400;color:#444444}
 .toc svg{transition:transform .2s ease}
 .toc a:hover,.toc a:focus-visible{color:#141414}
@@ -76,21 +76,28 @@ details[open] > nav{animation:menu-in .2s ease-out}
 /* handwritten notes look like ink from a pen */
 :is([style*="font-family: Caveat"],.note-red,.sh span,.bye,.more,.es-m i,.intro){filter:url(#ink);text-shadow:0 0 .5px rgba(186,41,36,.55),.35px .25px .2px rgba(186,41,36,.28)}
 </style>
+<style id="fell">
+/* IM Fell English everywhere except the handwritten notes */
+body{font-family:'IM Fell English',Georgia,serif}
+:where(p,li,span,a,small,label,figcaption,summary,input,button,dd,dt,b,i,em,strong):not([style*="Caveat"]){font-size-adjust:0.53}
+:is(h1,h2,h3,.t,.pub-t,.es-t,.al-n,.tg-t,.xo h3,.pc h3){letter-spacing:0 !important}
+input,button,select,textarea{font-family:'IM Fell English',Georgia,serif}
+</style>
 </head>
 <body>
-<div data-paper style="position: relative; min-height: 100vh; color: #141414; font-family: Inter, system-ui, sans-serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
+<div data-paper style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
 
 <div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BA2924; opacity: 0.55"></div>
 
 <header style="max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
-<a href="/" style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
+<a href="/" style="font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: 26px; letter-spacing: -0.03em; text-decoration: none; padding: 6px 0">marayika<span style="color: #BA2924">.</span></a>
 <details style="position: relative">
 <summary aria-label="Menu" style="list-style: none; cursor: pointer; width: 48px; height: 48px; display: flex; align-items: center; justify-content: center; border: 1.5px solid #141414; background: #FFFFFF; box-shadow: 3px 3px 0 #141414"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></summary>
 <nav aria-label="Main" style="position: absolute; right: 0; top: calc(100% + 10px); z-index: 20; min-width: 240px; background: #FFFFFF; border: 1.5px solid #141414; box-shadow: 4px 4px 0 #141414; display: flex; flex-direction: column">
-<a href="/portfolio/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio</a>
-<a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
-<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
-<a href="/contact/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
+<a href="/portfolio/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Portfolio</a>
+<a href="/diary/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Diary</a>
+<a href="/soft-epilogue/" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; border-bottom: 1px solid #141414; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Soft Epilogue</a>
+<a href="/contact/" aria-current="page" style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 14px 20px; text-decoration: none; font-family: 'IM Fell English', Georgia, serif; font-weight: 600; font-size: 22px; letter-spacing: -0.01em">Contact<span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; background: #BA2924"></span></a>
 </nav>
 </details>
 </header>
@@ -100,7 +107,7 @@ details[open] > nav{animation:menu-in .2s ease-out}
 <section class="hero" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 56px; align-items: center">
 <div style="display: flex; flex-direction: column; gap: 24px; min-width: 0">
 <p class="intro" style="margin: 0; font-family: Caveat, cursive; font-weight: 700; font-size: 30px; color: #BA2924">hi, I’m Ange, also Marayika</p>
-<h1 style="margin: 4px 0 0; max-width: 620px; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">A poet with<br><span style="white-space: nowrap">a day job.</span></h1>
+<h1 style="margin: 4px 0 0; max-width: 620px; font-family: 'IM Fell English', Georgia, serif; font-weight: 700; font-size: clamp(48px, 6.5vw, 84px); line-height: 0.95; letter-spacing: -0.02em">A poet with<br><span style="white-space: nowrap">a day job.</span></h1>
 <p class="hero-p">The day job involves research, public policy, strategy, technology and occasionally convincing people to fund good ideas. The poetry happens whenever it pleases. Both require an unreasonable amount of curiosity about the world and the people who inhabit it.</p>
 </div>
 
