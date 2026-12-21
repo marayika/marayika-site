@@ -244,7 +244,7 @@ html{scroll-behavior:smooth}section[id]{scroll-margin-top:28px}
 </style>
 <style>
 /* publications */
-.pubs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;max-width:860px}
+.pubs{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,280px));justify-content:space-between;gap:28px 40px}
 .pub-p{font-size:14px;color:#141414;font-weight:500}
 #publications .sh h2,#work .sh h2{font-size:24px;letter-spacing:-0.02em}
 .pub{display:flex;flex-direction:column;gap:4px;min-width:0}
@@ -258,7 +258,7 @@ a.pub-c:focus-visible{outline:2.5px solid #BA2924;outline-offset:4px}
 .pub-l{font-size:14px;font-weight:600;color:#BA2924;text-decoration:underline;text-underline-offset:3px;margin-top:2px}
 .pub-l:hover{color:#141414}
 [data-paper] .sheet .sh h2{line-height:1.15!important}
-@media (max-width:760px){.pubs{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 16px}}
+@media (max-width:760px){.pubs{grid-template-columns:repeat(2,minmax(0,1fr));justify-content:stretch;gap:24px 16px}}
 @media (prefers-reduced-motion:reduce){.pub-c{transition:none}}
 </style>
 
