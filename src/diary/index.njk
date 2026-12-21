@@ -97,7 +97,7 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 .note-red,.sh span,.intro,.bye,.more{font-size:18px!important}
 .es-m i{font-size:15px!important}
 figcaption[style*="font-style: italic"]{font-size:17px!important}
-footer p:not(.bye){font-weight:700!important;color:#141414!important}
+footer p:not(.bye){color:#141414!important}
 main{gap:44px!important}
 footer{padding-top:24px!important}
 </style>
@@ -155,6 +155,11 @@ header nav[aria-label="Main"] a{font-size:18px!important;padding:4px 12px!import
 header nav[aria-label="Main"] a > span[aria-hidden]{display:none!important}
 header nav[aria-label="Main"] a,header nav[aria-label="Main"] a *{transform:none!important;translate:none!important;line-height:1.3!important}
 </style>
+<style id="arrows">
+/* drawn arrows: the Fell font has none of its own */
+.arw{display:inline-block;width:.9em;height:.9em;vertical-align:-0.1em;flex:none}
+footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
+</style>
 </head>
 <body>
 <div data-paper style="position: relative; min-height: 100vh; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; background-position: max(0px, calc(50% + 14px - 590px)) 0; overflow: hidden">
@@ -205,7 +210,7 @@ header nav[aria-label="Main"] a,header nav[aria-label="Main"] a *{transform:none
 
 <footer style="max-width: 1180px; margin: 0 auto; padding: 0 40px 40px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #555555">
 <p style="margin: 0; color: #555555">© <span id="year">2026</span> marayika. · Kigali, Rwanda</p>
-<a href="/" style="color: #141414">← Back to home</a>
+<a href="/" style="color: #141414"><svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:scaleX(-1)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg> Back to home</a>
 </footer>
 </div>
 
