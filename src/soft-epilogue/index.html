@@ -112,6 +112,19 @@ main{gap:72px!important}
 .lc-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;padding:6px 0}
 .lc-hd{border-top:2px solid #141414;border-bottom:1px solid #141414;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#555555}
 .lc-in{font-style:italic;font-size:20px;border-bottom:1px solid #D9CDBC}
+.se-top{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 16px}
+.se-top h2{margin:0;font-size:26px;font-weight:700;letter-spacing:-0.02em}
+.toc{display:flex;flex-direction:column;border-top:2px solid #141414}
+.toc .row{display:grid;grid-template-columns:56px 240px minmax(0,1fr) 26px;column-gap:16px;align-items:center;padding:28px 0 27px;border-bottom:1px solid #141414;text-decoration:none;color:#141414}
+.toc .n{font-size:18px;font-weight:700;color:#BB0303}
+.toc .t{font-weight:600;font-size:24px;letter-spacing:-0.02em;transition:color .2s ease}
+.toc .d{font-size:16px;color:#444444}
+.toc .lib-row{background:#F0F5C8;padding-left:16px;padding-right:16px;margin:0 -16px;border-bottom:1px solid #141414}
+.toc .lib-row svg{transition:transform .2s ease;color:#141414}
+.toc .lib-row:hover .t{color:#868229}
+.toc .lib-row:hover svg{transform:translate(3px,-3px);color:#868229}
+.toc .lib-row:focus-visible{outline:2.5px solid #BB0303;outline-offset:4px}
+@media (max-width:700px){.toc .row{grid-template-columns:44px minmax(0,1fr) 26px;grid-template-areas:"n t a" ". d .";padding:14px 0 13px}.toc .n{grid-area:n}.toc .t{grid-area:t}.toc .d{grid-area:d}.toc svg{grid-area:a}.toc .lib-row{padding-left:12px;padding-right:12px;margin:0 -12px}}
 /* hope: tap to read */
 .hope summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;font-size:17px;color:#141414}
 .hope summary::-webkit-details-marker{display:none}
@@ -182,28 +195,12 @@ main{gap:72px!important}
 
 
 <section class="se-sec">
-<div class="se-head"><h2>What we do</h2><span class="se-note">three things, done with care</span></div>
-<ol class="se-list">
-<li><span class="n">01</span><span class="t">Sell books</span><span class="d">We sell new and second-hand books.</span></li>
-<li><span class="n">02</span><span class="t">Give books away</span><span class="d">Our profits help us give books away, especially to children. We give directly and through small local initiatives.</span></li>
-<li><span class="n">03</span><span class="t">Bring readers together</span><span class="d">We curate literary and educational events. People read together, discover new words and worlds, and reimagine the future.</span></li>
-</ol>
-</section>
-
-<section class="se-sec">
-<div class="se-head"><h2>The free library</h2><span class="se-note">read with us</span></div>
-<div class="lib">
-<div class="lib-l">
-<p>A shelf you can reach from anywhere.</p>
-<a class="lib-btn" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener">Open the library <svg class="arw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"/></svg></a>
-</div>
-<a class="lib-card nosnap" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener" aria-label="Open the free library">
-<span class="lc-free" aria-hidden="true">FREE</span>
-<span class="lc-k">Soft Epilogue · Library card</span>
-<span class="lc-t">Borrowed by</span>
-<span class="lc-row lc-hd"><span>Reader</span><span>Taken</span><span>Return</span></span>
-<span class="lc-row lc-in"><span>you</span><span>today</span><span>keep it</span></span>
-</a>
+<div class="se-top"><h2>What we do</h2><span class="se-note">four things, done with care</span></div>
+<div class="toc" data-rule>
+<div class="row"><span class="n">01</span><span class="t">Sell books</span><span class="d">We sell new and second-hand books.</span></div>
+<div class="row"><span class="n">02</span><span class="t">Give books away</span><span class="d">Our profits help us give books away, especially to children. We give directly and through small local initiatives.</span></div>
+<div class="row"><span class="n">03</span><span class="t">Bring readers together</span><span class="d">We curate literary and educational events. People read together, discover new words and worlds, and reimagine the future.</span></div>
+<a class="row lib-row" href="https://drive.google.com/drive/folders/1SZf44raF2r8OhDtb8jtmAiVdqMdC3Clu" target="_blank" rel="noopener"><span class="n">04</span><span class="t">Read with us</span><span class="d">The free library, a shelf you can reach from anywhere.</span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true" style="transform:rotate(-45deg)"><path d="M4 12.5c5-.4 10-.6 15-.3M14 7c2 1.8 3.6 3.4 5 5.2-1.6 1.7-3.2 3.4-5 5"></path></svg></a>
 </div>
 </section>
 
