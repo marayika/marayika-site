@@ -62,14 +62,9 @@ main{gap:44px!important}
 footer{padding-top:24px!important}
 </style>
 <style id="fixedhead">
-/* slim fixed header: two grid rows, logo and menu on the first */
-.hbar{position:fixed;top:0;left:0;right:0;height:56px;z-index:60;background-color:#FBFAF6;background-image:linear-gradient(#E6E2D8 1px,transparent 1px),linear-gradient(90deg,#E6E2D8 1px,transparent 1px);background-size:28px 28px;background-position:max(0px,calc(50% + 14px - 590px)) 0}
-.hbar > header{padding-top:0!important;height:28px;align-items:flex-start!important;flex-wrap:nowrap!important}
-.hbar > header > a{padding:0!important;line-height:28px!important;height:28px;translate:0 -13px!important;margin-top:6px}
-.hbar > header details{margin-top:6px}
-.hspace{height:96px}
-.margin-line{z-index:61}
-html{scroll-padding-top:84px}
+/* header scrolls with the page */
+.hbar{position:relative;z-index:60}
+.hspace{display:none}
 /* plain three-line menu icon, no box */
 header summary{border:0!important;background:transparent!important;box-shadow:none!important;width:48px!important;height:48px!important;margin-right:-12px}
 header summary::-webkit-details-marker{display:none}
@@ -80,7 +75,7 @@ header summary:focus-visible{outline:2px solid #BB0303;outline-offset:2px}
 header nav[aria-label="Main"]{border:0!important;box-shadow:none!important;background:#FBFAF6!important;min-width:200px!important;padding:6px 0!important;top:calc(100% + 4px)!important}
 header nav[aria-label="Main"] a{border-bottom:0!important;justify-content:flex-end!important;padding:8px 12px!important}
 header nav[aria-label="Main"] a:hover{color:#BB0303}
-header summary{translate:0 -10px}
+header summary{translate:0 -12px}
 header nav[aria-label="Main"]{background-image:linear-gradient(#E6E2D8 1px,transparent 1px),linear-gradient(90deg,#E6E2D8 1px,transparent 1px)!important;background-size:28px 28px!important;min-width:0!important;padding:2px 0!important;top:calc(100% - 8px)!important}
 header nav[aria-label="Main"] a{font-size:18px!important;padding:4px 3px 4px 12px!important;white-space:nowrap}
 header nav[aria-label="Main"] a > span[aria-hidden]{display:none!important}
@@ -254,11 +249,6 @@ snap();if(document.fonts)document.fonts.ready.then(snap);addEventListener('load'
 function fit(){if(!d.open)return;var pr=pp.getBoundingClientRect(),nr=n.getBoundingClientRect(),W=pp.clientWidth,ox=/590px/.test(pp.getAttribute('style')||'')?Math.max(0,W/2+14-590):0,m=function(v){return ((v%28)+28)%28};
 n.style.setProperty('background-position',m(ox-(nr.left-pr.left))+'px '+m(-(nr.top-pr.top))+'px','important');}
 d.addEventListener('toggle',fit);addEventListener('resize',fit);})();
-</script>
-<script>
-/* keep the bar's grid moving with the page grid so no seam shows */
-(function(){var b=document.querySelector('.hbar');if(!b)return;var x=b.style;function f(){x.backgroundPositionY=(-(window.scrollY%28))+'px'}addEventListener('scroll',f,{passive:true});f();
-var d=document.querySelector('header details');if(d)addEventListener('scroll',function(){if(d.open)d.dispatchEvent(new Event('toggle'))},{passive:true});})();
 </script>
 </body>
 </html>
