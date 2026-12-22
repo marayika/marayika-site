@@ -184,6 +184,9 @@ main{gap:72px!important}
 <style id="mobile-fixes">
 /* titles: two full grid rows per line on smaller screens so lines never collide */
 @media (max-width:900px){main h1{font-size:46px!important;line-height:56px!important}}
+/* plain white page, no grid */
+html,body,[data-paper]{background-color:#FFFFFF!important;background-image:none!important}
+.margin-line{display:none!important}
 /* menu: a plain white card so it reads as separate from the page */
 header nav[aria-label="Main"]{background:#FFFFFF!important;background-image:none!important;box-shadow:0 2px 4px rgba(0,0,0,.12),0 14px 28px rgba(0,0,0,.16)!important;padding:10px 4px!important;min-width:180px!important}
 header nav[aria-label="Main"] a{color:#141414!important;padding:6px 16px 6px 20px!important}

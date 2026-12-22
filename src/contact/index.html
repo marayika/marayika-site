@@ -111,6 +111,9 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 <style id="mobile-fixes">
 /* titles: two full grid rows per line on smaller screens so lines never collide */
 @media (max-width:900px){main h1{font-size:46px!important;line-height:56px!important}}
+/* plain white page, no grid */
+html,body,[data-paper]{background-color:#FFFFFF!important;background-image:none!important}
+.margin-line{display:none!important}
 /* menu: a plain white card so it reads as separate from the page */
 header nav[aria-label="Main"]{background:#FFFFFF!important;background-image:none!important;box-shadow:0 2px 4px rgba(0,0,0,.12),0 14px 28px rgba(0,0,0,.16)!important;padding:10px 4px!important;min-width:180px!important}
 header nav[aria-label="Main"] a{color:#141414!important;padding:6px 16px 6px 20px!important}
@@ -121,7 +124,7 @@ header nav[aria-label="Main"] a:focus-visible{outline:2px solid #BB0303;outline-
 <body>
 <div data-paper style="position: relative; min-height: 100vh; display: flex; flex-direction: column; color: #141414; font-family: 'IM Fell English', Georgia, serif; font-size: 17px; line-height: 1.6; background-color: #FBFAF6; background-image: linear-gradient(#E6E2D8 1px, transparent 1px), linear-gradient(90deg, #E6E2D8 1px, transparent 1px); background-size: 28px 28px; overflow: hidden">
 
-<div aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BB0303; opacity: 0.55"></div>
+<div class="margin-line" aria-hidden="true" style="position: absolute; top: 0; bottom: 0; left: 28px; width: 2px; background: #BB0303; opacity: 0.55"></div>
 
 <div class="hbar">
 <header style="width: calc(100% - 96px); max-width: 1180px; margin: 0 auto; padding: 28px 40px 0 56px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between; align-items: center">
