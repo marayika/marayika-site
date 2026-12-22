@@ -96,6 +96,15 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 @media (min-width:701px){[data-paper] main :is(.hero-p,.story p,.ls-p,.g-intro) ,[data-paper] main > section > p:not(.se-note):not(.ct-note):not(.orgs-lbl):not([class*="note"]){text-align:justify;hyphens:auto;-webkit-hyphens:auto}}
 [data-paper] main p{text-wrap:pretty}
 @media (max-width:700px){[data-paper] main h1{font-size:36px!important;line-height:1.1!important}}
+
+/* book-like body text: smaller, true black, natural Fell size */
+[data-paper] *{font-size-adjust:none!important}
+[data-paper] main :is(.hero-p,.ct-p,.g-intro,.ls-p,.lib-l p,.story,.story p,.d,.it-s,.wt-d,.lb-s,.pl-s){color:#141414!important}
+[data-paper] main :is([style*="color: #333333"],[style*="color: #444444"],[style*="color:#333333"]){color:#141414!important}
+[data-paper] main :is(.hero-p,.ct-p,.g-intro,.ls-p,.lib-l p,.story,.story p){font-size:17px!important;line-height:1.7}
+[data-paper] main :is(.l-sub,.s-sub){font-size:17px!important}
+[data-paper] main > section > p[style*="font-size: 19px"],[data-paper] main section > p[style*="font-size: 20px"]{font-size:17px!important;color:#141414!important}
+[data-paper] main .toc .d{font-size:15px!important}
 </style>
 <style id="tighter">
 .sh span,.bye,.more,.note-red,.intro,.it-d,.empty,.ph,figcaption{font-size-adjust:none!important}
