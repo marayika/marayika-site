@@ -49,10 +49,13 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 .bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
 </style>
 <style id="type">
-/* white page: an easy typographic rhythm instead of grid lines */
-[data-paper] :is(p,li,figcaption,summary,.d,.it-s,.wt-d,.ls-p,.l-sub,.s-sub,.ct-p,.g-intro){line-height:1.55}
-[data-paper] :is(h2,h3){line-height:1.2}
-[data-paper] h1{line-height:1!important;font-size:clamp(46px,6.2vw,88px)!important;letter-spacing:-0.035em}
+/* quieter, more intentional type, after Lolwe */
+[data-paper] :is(p,li,figcaption,summary,.d,.it-s,.wt-d,.ls-p,.l-sub,.s-sub,.ct-p,.g-intro){line-height:1.65}
+[data-paper] :is(h2,h3){line-height:1.25}
+[data-paper] main h1{line-height:1.08!important;font-size:clamp(38px,4.2vw,56px)!important;letter-spacing:-0.02em!important}
+@media (min-width:701px){[data-paper] main :is(.hero-p,.story p,.ls-p,.g-intro) ,[data-paper] main > section > p:not(.se-note):not(.ct-note):not(.orgs-lbl):not([class*="note"]){text-align:justify;hyphens:auto;-webkit-hyphens:auto}}
+[data-paper] main p{text-wrap:pretty}
+@media (max-width:700px){[data-paper] main h1{font-size:36px!important;line-height:1.1!important}}
 </style>
 <style id="tighter">
 .sh span,.bye,.more,.note-red,.intro,.it-d,.empty,.ph,figcaption{font-size-adjust:none!important}
@@ -184,7 +187,7 @@ main{gap:72px!important}
 </style>
 <style id="mobile-fixes">
 /* titles: two full grid rows per line on smaller screens so lines never collide */
-@media (max-width:700px){main h1{font-size:46px!important;line-height:1.02!important}}
+
 /* white page; things that sit on it are cream */
 .margin-line{display:none!important}
 html,body,[data-paper]{background-color:#FFFFFF!important;background-image:none!important}
