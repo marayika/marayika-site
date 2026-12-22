@@ -7,11 +7,11 @@
 <meta name="description" content="Write to Marayika.">
 <meta property="og:title" content="Contact — Marayika">
 <meta property="og:description" content="Write to Marayika.">
-<meta property="og:image" content="https://marayika.com/images/og-contact.png">
+<meta property="og:image" content="https://marayika.com/images/og-contact-2.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://marayika.com/images/og-contact.png">
+<meta name="twitter:image" content="https://marayika.com/images/og-contact-2.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&amp;display=swap">
@@ -48,10 +48,11 @@ h2:not([style*="font-size: 1"]){font-size:26px!important}
 .note-red,.sh span,.intro{font-size:22px!important}
 .bye{font-family:'IM Fell English',Georgia,serif!important;font-style:italic;font-weight:400!important;font-size:20px!important;filter:none!important;text-shadow:none!important}
 </style>
-<style id="notebook">
-/* Notebook: every line of writing rests on a grid line (28px). */
-[data-paper] :is(p,li,h2,h3,figcaption,summary,span,a,div):not(h1 *):not(.nosnap,.nosnap *){line-height:round(up,1.15em,28px)!important}
-[data-paper] h1{line-height:round(0.95em,28px)!important}
+<style id="type">
+/* white page: an easy typographic rhythm instead of grid lines */
+[data-paper] :is(p,li,figcaption,summary,.d,.it-s,.wt-d,.ls-p,.l-sub,.s-sub,.ct-p,.g-intro){line-height:1.55}
+[data-paper] :is(h2,h3){line-height:1.2}
+[data-paper] h1{line-height:1!important;font-size:clamp(46px,6.2vw,88px)!important;letter-spacing:-0.035em}
 </style>
 <style id="tighter">
 .sh span,.bye,.more,.note-red,.intro,.it-d,.empty,.ph,figcaption{font-size-adjust:none!important}
@@ -110,7 +111,7 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 </style>
 <style id="mobile-fixes">
 /* titles: two full grid rows per line on smaller screens so lines never collide */
-@media (max-width:900px){main h1{font-size:46px!important;line-height:56px!important}}
+@media (max-width:700px){main h1{font-size:46px!important;line-height:1.02!important}}
 /* plain white page, no grid */
 html,body,[data-paper]{background-color:#FFFFFF!important;background-image:none!important}
 .margin-line{display:none!important}
@@ -171,23 +172,7 @@ header nav[aria-label="Main"] a:focus-visible{outline:2px solid #BB0303;outline-
   document.querySelectorAll('main > section').forEach(function(s, i){ if (i === 0) s.classList.add('in'); else io.observe(s); });
 })();
 </script>
-<script>
-/* Rest the first line of every piece of writing on the nearest grid line. */
-(function(){
-var G=28,paper=document.querySelector('[data-paper]');if(!paper)return;
-function blocks(){var out=[],seen=new Set(),w=document.createTreeWalker(paper,NodeFilter.SHOW_TEXT,{acceptNode:function(n){return /\S/.test(n.nodeValue)?1:3}}),n;
-while(n=w.nextNode()){var e=n.parentElement;while(e&&e!==paper&&getComputedStyle(e).display==='inline')e=e.parentElement;
-if(!e||e===paper||seen.has(e)||e.closest('svg,figure,.nosnap,[aria-hidden="true"]'))continue;seen.add(e);out.push([e,n]);}
-return out.filter(function(p){for(var a=p[0].parentElement;a&&a!==paper;a=a.parentElement)if(seen.has(a))return false;return true;});}
-function snap(){var list=blocks(),top,rules=paper.querySelectorAll('[data-rule]');list.forEach(function(p){p[0].style.translate='';});rules.forEach(function(r){r.style.translate='';});top=paper.getBoundingClientRect().top;
-rules.forEach(function(r){var y=r.getBoundingClientRect().top-top,d=Math.round(y/G)*G-y;if(Math.abs(d)>.3)r.style.translate='0 '+d.toFixed(2)+'px';});
-var res=list.map(function(p){var m=document.createElement('span');m.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';
-p[1].parentNode.insertBefore(m,p[1]);var b=m.getBoundingClientRect().bottom-top;m.remove();return [p[0],Math.round(b/G)*G-b];});
-res.forEach(function(r){if(Math.abs(r[1])>.3)r[0].style.translate='0 '+r[1].toFixed(2)+'px';});}
-var tm;function later(){clearTimeout(tm);tm=setTimeout(snap,120);}
-snap();if(document.fonts)document.fonts.ready.then(snap);addEventListener('load',snap);addEventListener('resize',later);document.addEventListener('toggle',later,true);
-})();
-</script>
+
 <script>
 /* menu paper: line its grid up with the page grid */
 (function(){var d=document.querySelector('header details'),n=d&&d.querySelector('nav'),pp=document.querySelector('[data-paper]');if(!n||!pp)return;
