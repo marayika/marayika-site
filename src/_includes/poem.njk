@@ -289,6 +289,8 @@ header nav[aria-label="Main"] a:focus-visible{outline:2px solid #BB0303;outline-
 .pm{max-width:640px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:6px}
 .pm-back{align-self:flex-start;font-size:15px;color:#141414;text-decoration:none;margin-bottom:28px}
 .pm-back:hover{color:#BB0303}
+.pm{max-width:760px!important}
+.pm-img{display:block;width:100%;height:auto;margin:0 0 40px;box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 24px rgba(0,0,0,.08)}
 [data-paper] main .pm h1{font-size:clamp(30px,3.4vw,40px)!important;line-height:1.15!important;margin:0}
 .pm-by{margin:6px 0 0;font-size:18px;color:#141414}
 .pm-date{margin:0;font-size:16px;color:#141414}
@@ -323,6 +325,7 @@ header nav[aria-label="Main"] a:focus-visible{outline:2px solid #BB0303;outline-
 <main style="max-width: 1180px; margin: 0 auto; padding: 56px 40px 72px 56px; display: flex; flex-direction: column; gap: 0">
 <article class="pm">
 <a class="pm-back" href="/diary/poetry/">← poetry</a>
+{% if cover %}<img class="pm-img" src="{{ cover }}" alt="{{ cover_alt }}">{% endif %}
 <h1>{{ title }}</h1>
 <p class="pm-by">Ange Théonastine Ashimwe</p>
 <p class="pm-date">{{ page.date | dayMonthYear }}</p>

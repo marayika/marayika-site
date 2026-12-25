@@ -5,6 +5,8 @@ category: Poetry
 layout: poem.njk
 permalink: /diary/poetry/god-knows-i-have-tried/
 link: /diary/poetry/god-knows-i-have-tried/
+cover: /media/god-knows-i-have-tried.jpg
+cover_alt: "Illustration: a woman in a gold slip dress sits in a deep red armchair beside a Christmas tree, a gold bauble resting on her lap, tangerines on the windowsill"
 excerpt: "This will be the last Christmas / I attempt to turn words into fruit"
 ---
 This will be the last Christmas
