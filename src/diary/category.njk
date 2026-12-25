@@ -187,6 +187,10 @@ footer p:not(.bye),footer p:not(.bye) *{font-weight:400!important}
 </style>
 <style id="shelves">
 /* entries: whole image, title, black italic line */
+.ptext{aspect-ratio:1400/788;display:flex!important;align-items:center;justify-content:center;background:#F5F1E8!important;box-shadow:none!important}
+.pt-in{font-style:italic;font-size:clamp(17px,1.7vw,22px);line-height:1.55;color:#141414;text-align:left;padding:0 12%}
+.pt-dots{display:block;color:#BB0303}
+.items a:hover .ptext{background:#EFE9DC!important}
 .items{align-items:start}
 .pimg{display:block;width:100%;background:#FFFFFF;box-shadow:0 1px 2px rgba(0,0,0,.06),0 8px 22px rgba(0,0,0,.07);overflow:hidden}
 .pimg img{display:block;width:100%;height:auto;transition:transform .5s ease}
@@ -364,7 +368,7 @@ header nav[aria-label="Main"] a:focus-visible{outline:2px solid #BB0303;outline-
 {% else %}
 <ul class="items">
 {% for post in collections.diary | reverse %}{% if post.data.category == cat.match %}{% set found = 1 %}
-<li><a href="{{ post.data.link }}" target="_blank" rel="noopener">{% if post.data.cover %}<span class="pimg"><img src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}" loading="lazy"></span>{% endif %}<span class="it-t">{{ post.data.title }}</span></a></li>
+<li><a href="{{ post.data.link }}"{% if post.data.link.startsWith("http") %} target="_blank" rel="noopener"{% endif %}>{% if post.data.cover %}<span class="pimg"><img src="{{ post.data.cover }}" alt="{{ post.data.cover_alt }}" loading="lazy"></span>{% else %}<span class="pimg ptext"><span class="pt-in">{{ post.data.excerpt | replace(" / ", "<br>") | safe }}<span class="pt-dots" aria-hidden="true">…</span></span></span>{% endif %}<span class="it-t">{{ post.data.title }}</span></a></li>
 {% endif %}{% endfor %}
 </ul>
 {% endif %}
